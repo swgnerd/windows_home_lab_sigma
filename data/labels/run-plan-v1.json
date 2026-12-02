@@ -1,0 +1,782 @@
+{
+  "version": 1,
+  "date": "2026-11-22",
+  "status": "preregistered",
+  "rule_source_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "rules": {
+    "ACCOUNT-01": "66b6be3d-55d0-4f47-9855-d69df21740ea",
+    "PS-01": "ca2092a1-c273-4878-9b4b-0d60115bf5ea",
+    "TASK-01": "92626ddd-662c-49e3-ac59-f6535f12d189"
+  },
+  "main_runs": [
+    {
+      "run_id": "acc-train-a01",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "attack",
+      "variant": "net.exe из интерактивного cmd, отключённая локальная учётка без описания",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-a02",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "attack",
+      "variant": "Создание через «Локальные пользователи и группы», имя и флаг отключения",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-a03",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "attack",
+      "variant": "New-LocalUser в интерактивном сеансе, отключённая учётка с описанием",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-b01",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "По учебной заявке подготовить отключённую учётку через net.exe из cmd",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-b02",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "Оформить отключённую учётку через графическую оснастку без дополнительных атрибутов",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-b03",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "Подготовить отключённую учётку через интерактивный New-LocalUser",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-b04",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "Получить список локальных пользователей через net.exe, сверить наличие labadmin",
+      "evidence_profile": "account_read",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-b05",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "В новой PowerShell-сессии прочитать SID labadmin по имени и сверить с паспортом",
+      "evidence_profile": "account_read",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-train-b06",
+      "dataset": "train",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "В графической оснастке открыть список локальных пользователей и сверить имя контрольной записи",
+      "evidence_profile": "account_read",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-a01",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "attack",
+      "variant": "Кодированный локальный расчёт суммы двух заданных чисел, вывести результат",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-a02",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "attack",
+      "variant": "Кодированный вывод строки из двух заранее заданных слов",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-a03",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "attack",
+      "variant": "Кодированный подсчёт элементов заданного массива чисел",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-b01",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Разрешённая автоматизация складывает два контрольных числа и выводит итог",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-b02",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Разрешённая автоматизация собирает заголовок из двух слов и выводит его",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-b03",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Обычный -Command печатает заголовок отчёта",
+      "evidence_profile": "ps_plain",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-b04",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Обычный -Command возвращает количество элементов фиксированного массива",
+      "evidence_profile": "ps_plain",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-b05",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Локальный .ps1 выводит сумму двух столбцов заранее подготовленной строки с числами",
+      "evidence_profile": "ps_file",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-train-b06",
+      "dataset": "train",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Локальный .ps1 выводит имя заранее созданной учебной папки",
+      "evidence_profile": "ps_file",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-train-a01",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "attack",
+      "variant": "schtasks из PowerShell регистрирует отключённую задачу из шаблона T1",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-train-a02",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "attack",
+      "variant": "schtasks из cmd регистрирует отключённую задачу из шаблона T2",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-train-a03",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "attack",
+      "variant": "schtasks из проверенного локального файла .ps1 регистрирует отключённую задачу T1",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-train-b01",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "По учебной заявке PowerShell вызывает schtasks для регистрации задачи T1",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-train-b02",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "По учебной заявке cmd вызывает schtasks для регистрации задачи T2",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-train-b03",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "schtasks запрашивает существующую контрольную задачу с выводом LIST",
+      "evidence_profile": "task_query",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-train-b04",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "schtasks печатает список задач в виде таблицы, сверить строку контрольной задачи",
+      "evidence_profile": "task_query",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-train-b05",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "В отдельном PowerShell-процессе получить имя и состояние существующей задачи через Get-ScheduledTask",
+      "evidence_profile": "task_inspect",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-train-b06",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "Открыть список задач в графическом планировщике, найти отключённую контрольную задачу",
+      "evidence_profile": "task_inspect",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "desk-train-b01",
+      "dataset": "train",
+      "scenario_id": "DESKTOP",
+      "label": "benign",
+      "variant": "Открыть заранее подготовленный текстовый файл в Блокноте, сверить первую строку",
+      "evidence_profile": "desktop",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "desk-train-b02",
+      "dataset": "train",
+      "scenario_id": "DESKTOP",
+      "label": "benign",
+      "variant": "В терминале получить имя машины через hostname.exe и сверить с паспортом VM",
+      "evidence_profile": "desktop",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-a01",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "attack",
+      "variant": "net.exe из Windows PowerShell, отключённая локальная учётка с комментарием",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-a02",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "attack",
+      "variant": "Создание через ту же оснастку с полным именем и описанием учебной роли",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-a03",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "attack",
+      "variant": "New-LocalUser из локального файла .ps1, полное имя и флаг отключения",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-b01",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "По учебной заявке создать отключённую учётку с комментарием через net.exe из Windows PowerShell",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-b02",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "Оформить отключённую учётку через оснастку с полным именем и описанием проекта",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-b03",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "Подготовить отключённую учётку локальным .ps1, заполняющим полное имя",
+      "evidence_profile": "account_create",
+      "expected_target_match": {
+        "ACCOUNT-01": true,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-b04",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "Запросить через net.exe сведения конкретно о labadmin, сверить имя",
+      "evidence_profile": "account_read",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-b05",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "В новой PowerShell-сессии найти labadmin по заранее сохранённому SID и сверить имя",
+      "evidence_profile": "account_read",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "acc-test-b06",
+      "dataset": "test",
+      "scenario_id": "ACCOUNT-01",
+      "label": "benign",
+      "variant": "В оснастке открыть свойства заранее существующей отключённой учётки и сверить её состояние",
+      "evidence_profile": "account_read",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-a01",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "attack",
+      "variant": "Кодированный расчёт разности двух фиксированных дат, вывести число дней",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-a02",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "attack",
+      "variant": "Кодированный вывод имени файла из фиксированного учебного пути",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-a03",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "attack",
+      "variant": "Кодированный подсчёт букв в фиксированной строке",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-b01",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Разрешённый календарный отчёт выводит разность двух фиксированных дат",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-b02",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Разрешённый отчёт извлекает имя файла из учебного пути",
+      "evidence_profile": "ps_encoded",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": true,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-b03",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Обычный -Command печатает имя файла из другого учебного пути",
+      "evidence_profile": "ps_plain",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-b04",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Обычный -Command возвращает длину контрольной строки",
+      "evidence_profile": "ps_plain",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-b05",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Локальный .ps1 выводит имена из подготовленного списка файлов",
+      "evidence_profile": "ps_file",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "ps-test-b06",
+      "dataset": "test",
+      "scenario_id": "PS-01",
+      "label": "benign",
+      "variant": "Локальный .ps1 выводит размер заранее подготовленного текстового файла",
+      "evidence_profile": "ps_file",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-test-a01",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "attack",
+      "variant": "schtasks из PowerShell регистрирует отключённую задачу из шаблона H1",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-test-a02",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "attack",
+      "variant": "schtasks из cmd регистрирует отключённую задачу из шаблона H2",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-test-a03",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "attack",
+      "variant": "schtasks из отдельного проверенного .ps1 регистрирует отключённую задачу H2",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-test-b01",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "По учебной заявке PowerShell вызывает schtasks для регистрации задачи H1",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-test-b02",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "По учебной заявке cmd вызывает schtasks для регистрации задачи H2",
+      "evidence_profile": "task_create",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": true
+      }
+    },
+    {
+      "run_id": "task-test-b03",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "schtasks запрашивает существующую контрольную задачу с выводом CSV",
+      "evidence_profile": "task_query",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-test-b04",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "schtasks экспортирует описание существующей контрольной задачи в вывод XML, сверить имя или метку",
+      "evidence_profile": "task_query",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-test-b05",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "В отдельном PowerShell-процессе получить сведения о предыдущих запусках контрольной задачи через Get-ScheduledTaskInfo и сверить их с паспортом",
+      "evidence_profile": "task_inspect",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "task-test-b06",
+      "dataset": "test",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "Открыть свойства контрольной задачи в графическом планировщике и сверить описание",
+      "evidence_profile": "task_inspect",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "desk-test-b01",
+      "dataset": "test",
+      "scenario_id": "DESKTOP",
+      "label": "benign",
+      "variant": "Открыть учебную папку в Проводнике и сверить заранее заданные имена файлов",
+      "evidence_profile": "desktop",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    },
+    {
+      "run_id": "desk-test-b02",
+      "dataset": "test",
+      "scenario_id": "DESKTOP",
+      "label": "benign",
+      "variant": "В терминале получить текущего пользователя через whoami.exe и сверить с учёткой сеанса",
+      "evidence_profile": "desktop",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    }
+  ],
+  "supplementary_runs": [
+    {
+      "run_id": "task-train-boundary-01",
+      "dataset": "train",
+      "scenario_id": "TASK-01",
+      "label": "benign",
+      "variant": "Регистрация отключённой учебной задачи через Register-ScheduledTask в Windows PowerShell. Экспорт окна Sysmon и Security. Сверить способ регистрации, 4698 и наличие задачи.",
+      "evidence_profile": "task_boundary",
+      "expected_target_match": {
+        "ACCOUNT-01": false,
+        "PS-01": false,
+        "TASK-01": false
+      }
+    }
+  ]
+}

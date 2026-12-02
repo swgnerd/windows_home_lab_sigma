@@ -1,0 +1,60 @@
+[
+  {
+    "EventRecordID": 101,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "EventID": 1,
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "OriginalFileName": "PowerShell.EXE",
+    "User": "FIXTURE\\analyst",
+    "CommandLine": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand JABsAGEAYgBUAGUAeAB0ACAAPQAgACcATABBAEIALQBQAFMALQBDAEgARQBDAEsAJwA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAGwAYQBiAFQAZQB4AHQA"
+  },
+  {
+    "EventRecordID": 102,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "EventID": 1,
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "OriginalFileName": "PowerShell.EXE",
+    "User": "FIXTURE\\analyst",
+    "CommandLine": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -Command $labText = 'LAB-PS-CHECK'; Write-Output $labText"
+  },
+  {
+    "EventRecordID": 103,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "EventID": 1,
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "OriginalFileName": "PowerShell.EXE",
+    "User": "FIXTURE\\analyst",
+    "CommandLine": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEwAQQBCAC0AUABTAC0AQwBIAEUAQwBLACcA"
+  },
+  {
+    "EventRecordID": 104,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "EventID": 1,
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "OriginalFileName": "PowerShell.EXE",
+    "User": "FIXTURE\\analyst"
+  },
+  {
+    "EventRecordID": 105,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "EventID": 1,
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "OriginalFileName": "PowerShell.EXE",
+    "User": "FIXTURE\\operator",
+    "CommandLine": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand JABsAGEAYgBUAGUAeAB0ACAAPQAgACcATABBAEIALQBQAFMALQBDAEgARQBDAEsAJwA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAGwAYQBiAFQAZQB4AHQA"
+  },
+  {
+    "EventRecordID": 106,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "EventID": 1,
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "User": "FIXTURE\\analyst",
+    "CommandLine": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand JABsAGEAYgBUAGUAeAB0ACAAPQAgACcATABBAEIALQBQAFMALQBDAEgARQBDAEsAJwA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAGwAYQBiAFQAZQB4AHQA"
+  }
+]

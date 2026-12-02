@@ -1,0 +1,5 @@
+[
+  {"record":301,"case":"creation in Security","match":true},
+  {"record":302,"case":"deletion in Security","match":false},
+  {"record":303,"case":"same event number on another channel","match":false}
+]

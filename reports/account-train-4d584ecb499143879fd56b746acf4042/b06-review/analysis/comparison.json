@@ -1,0 +1,72 @@
+{
+  "run_id": "acc-train-b06",
+  "dataset": "train",
+  "label": "benign",
+  "method": "gui-read",
+  "account_name": "labadmin",
+  "target_sid": "S-1-5-21-2182019664-868039093-837581420-1001",
+  "start_utc": "2026-11-22T20:14:59.0573545Z",
+  "end_utc": "2026-11-22T20:15:14.1648941Z",
+  "definitive": true,
+  "artifact_directory": "attempt-5ad7b85629d94d1bbc8072a74c1bb91b",
+  "input_sha256": {
+    "action.json": "1D4A942DB1045D9D784B140BADEE07FEB71882E59386BAC46667702318E11E18",
+    "export/source.json": "6816B80DFBF8A4CE5B82A9611C17663A8EF6A95DD68E11D2F035EE5946DD4F3B",
+    "export/security.evtx": "CD371D94091C49A6E01F2B01B43B04CA1AF6FA4E5CA06D60832D60FF454C36A3",
+    "export/sysmon.evtx": "3ACEFCCE892E0432FEFB25A938E45815CB705EB581F25D6550613AC2E369F2A8",
+    "export/security-with-reference.evtx": "E7AEEFD06D2979A1B7B856E52069376D9021D53AB06AA3E9379B1977314D7787"
+  },
+  "artifact_sha256": {
+    "ACCOUNT-01-performance.json": "90D60479B7D6B41213909019EBC0AC5D6266C11ECDA4286B71623CDBA7FED4E2",
+    "ACCOUNT-01.json": "F8916E0F43FE89DB3F48CC58F1139B94592D7259D41B97F6DBCD9E306D27F7AE",
+    "ACCOUNT-01.log": "0A5447B5104F74BE625670DE14EF165AE3D9E97C1FFC117EF38ED5CCA9963D72",
+    "PS-01-performance.json": "CBDF723CDA1D3DF1C75F390225105121DF16137317089018C4C948317B150BCA",
+    "PS-01.json": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "PS-01.log": "11E0621DAE657D2A459D940C5A57DED6DE54DDB3FBD6CBFA6A9F264862AF631E",
+    "TASK-01-performance.json": "EBC49747EB33D6C006FB98EA60D2125024C361D16DABCBF3561F2D1C8DCDE7CB",
+    "TASK-01.json": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "TASK-01.log": "D5623FC1623204AF951BAC9625744A27718C328C3A36CC5DCF5EF4A26644BD32"
+  },
+  "results": [
+    {
+      "Rule": "ACCOUNT-01",
+      "RuleId": "66b6be3d-55d0-4f47-9855-d69df21740ea",
+      "RuleSHA256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "ExpectedTargetHits": 0,
+      "Status": "PASS",
+      "TargetHits": 0,
+      "OtherHits": 0,
+      "ReferenceHits": 1,
+      "ProcessedEvents": 2,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-4d584ecb499143879fd56b746acf4042\\b06-review\\analysis\\attempt-5ad7b85629d94d1bbc8072a74c1bb91b\\ACCOUNT-01",
+      "Note": ""
+    },
+    {
+      "Rule": "PS-01",
+      "RuleId": "ca2092a1-c273-4878-9b4b-0d60115bf5ea",
+      "RuleSHA256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+      "ExpectedTargetHits": 0,
+      "Status": "PASS",
+      "TargetHits": 0,
+      "OtherHits": 0,
+      "ReferenceHits": 0,
+      "ProcessedEvents": 10,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-4d584ecb499143879fd56b746acf4042\\b06-review\\analysis\\attempt-5ad7b85629d94d1bbc8072a74c1bb91b\\PS-01",
+      "Note": ""
+    },
+    {
+      "Rule": "TASK-01",
+      "RuleId": "92626ddd-662c-49e3-ac59-f6535f12d189",
+      "RuleSHA256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+      "ExpectedTargetHits": 0,
+      "Status": "PASS",
+      "TargetHits": 0,
+      "OtherHits": 0,
+      "ReferenceHits": 0,
+      "ProcessedEvents": 10,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-4d584ecb499143879fd56b746acf4042\\b06-review\\analysis\\attempt-5ad7b85629d94d1bbc8072a74c1bb91b\\TASK-01",
+      "Note": ""
+    }
+  ],
+  "gui_name_case_review": true
+}

@@ -1,0 +1,7 @@
+# Byte-for-byte copies used in the evaluation manifests.
+rules/windows/upstream/* -text
+lab/sysmon/*.xml -text
+lab/freeze.json -text
+lab/atomic/ps-positive-definition.yaml -text
+data/labels/run-plan-v1.json -text
+scripts/**/*.ps1 -text

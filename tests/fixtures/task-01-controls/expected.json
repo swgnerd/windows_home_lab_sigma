@@ -1,0 +1,4 @@
+[
+  { "record": 201, "case": "request to register the disabled teaching task", "match": true },
+  { "record": 202, "case": "query of the same task", "match": false }
+]

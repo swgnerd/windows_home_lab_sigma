@@ -1,0 +1,70 @@
+﻿{
+    "run_id":  "acc-train-b01",
+    "dataset":  "train",
+    "label":  "benign",
+    "method":  "cmd-create",
+    "account_name":  "Office-5917",
+    "target_sid":  "S-1-5-21-2182019664-868039093-837581420-1007",
+    "start_utc":  "2026-11-22T19:42:27.4373877Z",
+    "end_utc":  "2026-11-22T19:45:41.2541025Z",
+    "definitive":  true,
+    "artifact_directory":  "attempt-a067622cee284626820ae2b315f00208",
+    "input_sha256":  {
+                         "action.json":  "C907E5ED52B23CF06D89FA7F1C4911924E15D1DF8CEAAD1D7A2693FA4FBE0E46",
+                         "export/source.json":  "67A24AAE1B362B6C4CF5A392D6FFE8B86E21808A16034AFA543AA250FB7B9FCB",
+                         "export/security.evtx":  "BFCB12D3F1141F0D1FD72CF2A4C3A2C577B9D37C71B4A3979594353ED4D84DB3",
+                         "export/sysmon.evtx":  "8122CEC214428B8F4B4373AB1764C39E75ACFA7CC4AD50714CFB50F6F201E2E9"
+                     },
+    "artifact_sha256":  {
+                            "ACCOUNT-01-performance.json":  "67F3054C018AC2E76A5F4D21226775C4023EB7C63B345EC772D3CCCDA90306DB",
+                            "ACCOUNT-01.json":  "121D93B6383B00539152731A9FEE02D43E0BBDC6DE757E4D8180493ABA17E1C5",
+                            "ACCOUNT-01.log":  "DA6D894A1EC2061D22CA947E936C941A5D3C4E04A4E6F95CD89841240AEDEF00",
+                            "PS-01-performance.json":  "8E7C88969BA83D1B3F45BAFDA1BE89E25B9FBD5DCB4530F3306D62A40598DA94",
+                            "PS-01.json":  "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+                            "PS-01.log":  "2B0F21A2E010E2DE3EBC42B33EF906620520A0691AA8E6656B121A734D347058",
+                            "TASK-01-performance.json":  "B5360265EBBD44099EB15D306B0972E4A0C1C3D665615911EA7B3B4EA324D232",
+                            "TASK-01.json":  "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+                            "TASK-01.log":  "37C7ABFD937FD370B62F908E132B2B5CAA5D1ECF79C8679674390129A47A542D"
+                        },
+    "results":  [
+                    {
+                        "Rule":  "ACCOUNT-01",
+                        "RuleId":  "66b6be3d-55d0-4f47-9855-d69df21740ea",
+                        "RuleSHA256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                        "ExpectedTargetHits":  1,
+                        "Status":  "PASS",
+                        "TargetHits":  1,
+                        "OtherHits":  0,
+                        "ReferenceHits":  0,
+                        "ProcessedEvents":  55,
+                        "ResultPrefix":  "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\acc-train-b01\\analysis\\attempt-a067622cee284626820ae2b315f00208\\ACCOUNT-01",
+                        "Note":  ""
+                    },
+                    {
+                        "Rule":  "PS-01",
+                        "RuleId":  "ca2092a1-c273-4878-9b4b-0d60115bf5ea",
+                        "RuleSHA256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                        "ExpectedTargetHits":  0,
+                        "Status":  "PASS",
+                        "TargetHits":  0,
+                        "OtherHits":  0,
+                        "ReferenceHits":  0,
+                        "ProcessedEvents":  17,
+                        "ResultPrefix":  "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\acc-train-b01\\analysis\\attempt-a067622cee284626820ae2b315f00208\\PS-01",
+                        "Note":  ""
+                    },
+                    {
+                        "Rule":  "TASK-01",
+                        "RuleId":  "92626ddd-662c-49e3-ac59-f6535f12d189",
+                        "RuleSHA256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                        "ExpectedTargetHits":  0,
+                        "Status":  "PASS",
+                        "TargetHits":  0,
+                        "OtherHits":  0,
+                        "ReferenceHits":  0,
+                        "ProcessedEvents":  17,
+                        "ResultPrefix":  "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\acc-train-b01\\analysis\\attempt-a067622cee284626820ae2b315f00208\\TASK-01",
+                        "Note":  ""
+                    }
+                ]
+}

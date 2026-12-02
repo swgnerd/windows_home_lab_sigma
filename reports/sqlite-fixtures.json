@@ -1,0 +1,61 @@
+{
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "versions": {
+    "sigma-cli": "4.0.1",
+    "pysigma": "2.1.1",
+    "pysigma-backend-sqlite": "2.2.0",
+    "pysigma-pipeline-sysmon": "3.0.0",
+    "pysigma-pipeline-windows": "3.0.0"
+  },
+  "zircolite_sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+  "input_sha256": "92E65CC1867D02D42946AE77F38DEA8CD7E245FF74B4953331E0B5F97FF5B84D",
+  "fixture_rows": 11,
+  "rules": {
+    "ACCOUNT-01": {
+      "sha256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "sql": "SELECT * FROM logs WHERE Channel='Security' AND EventID=4720",
+      "expected": [
+        301
+      ],
+      "sqlite_matches": [
+        301
+      ],
+      "zircolite_matches": [
+        301
+      ]
+    },
+    "PS-01": {
+      "sha256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+      "sql": "SELECT * FROM logs WHERE Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND (((Image LIKE '%\\\\powershell.exe' ESCAPE '\\' OR Image LIKE '%\\\\pwsh.exe' ESCAPE '\\') OR (OriginalFileName='PowerShell.EXE' OR OriginalFileName='pwsh.dll')) AND ((CommandLine LIKE '% -e%' ESCAPE '\\' AND (CommandLine LIKE '% JAB%' ESCAPE '\\' OR CommandLine LIKE '% SUVYI%' ESCAPE '\\' OR CommandLine LIKE '% SQBFAFgA%' ESCAPE '\\' OR CommandLine LIKE '% aQBlAHgA%' ESCAPE '\\' OR CommandLine LIKE '% aWV4I%' ESCAPE '\\' OR CommandLine LIKE '% IAA%' ESCAPE '\\' OR CommandLine LIKE '% IAB%' ESCAPE '\\' OR CommandLine LIKE '% UwB%' ESCAPE '\\' OR CommandLine LIKE '% cwB%' ESCAPE '\\')) OR (CommandLine LIKE '%.exe -ENCOD %' ESCAPE '\\' OR CommandLine LIKE '% BA^J e-%' ESCAPE '\\')) AND (NOT COALESCE((CommandLine LIKE '% -ExecutionPolicy remotesigned %' ESCAPE '\\'), 0))))",
+      "expected": [
+        101,
+        105,
+        106
+      ],
+      "sqlite_matches": [
+        101,
+        105,
+        106
+      ],
+      "zircolite_matches": [
+        101,
+        105,
+        106
+      ]
+    },
+    "TASK-01": {
+      "sha256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+      "sql": "SELECT * FROM logs WHERE Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND ((Image LIKE '%\\\\schtasks.exe' ESCAPE '\\' AND CommandLine LIKE '% /create %' ESCAPE '\\') AND (NOT COALESCE((User LIKE '%AUTHORI%' ESCAPE '\\' OR User LIKE '%AUTORI%' ESCAPE '\\'), 0)) AND (NOT COALESCE(((ParentImage LIKE 'C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\integration\\\\integrator.exe' ESCAPE '\\' OR ParentImage LIKE 'C:\\\\Program Files (x86)\\\\Microsoft Office\\\\root\\\\integration\\\\integrator.exe' ESCAPE '\\') AND (Image LIKE 'C:\\\\Windows\\\\System32\\\\schtasks.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\SysWOW64\\\\schtasks.exe' ESCAPE '\\') AND CommandLine LIKE '%Microsoft\\\\Office\\\\Office Performance Monitor%' ESCAPE '\\'), 0))))",
+      "expected": [
+        201
+      ],
+      "sqlite_matches": [
+        201
+      ],
+      "zircolite_matches": [
+        201
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[{
+  "title": "Suspicious Encoded PowerShell Command Line",
+  "id": "ca2092a1-c273-4878-9b4b-0d60115bf5ea",
+  "description": "Detects suspicious powershell process starts with base64 encoded commands (e.g. Emotet)",
+  "sigmafile": "",
+  "sigma": [
+    "SELECT * FROM logs WHERE Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND (((Image LIKE '%\\\\powershell.exe' ESCAPE '\\' OR Image LIKE '%\\\\pwsh.exe' ESCAPE '\\') OR (OriginalFileName='PowerShell.EXE' OR OriginalFileName='pwsh.dll')) AND ((CommandLine LIKE '% -e%' ESCAPE '\\' AND (CommandLine LIKE '% JAB%' ESCAPE '\\' OR CommandLine LIKE '% SUVYI%' ESCAPE '\\' OR CommandLine LIKE '% SQBFAFgA%' ESCAPE '\\' OR CommandLine LIKE '% aQBlAHgA%' ESCAPE '\\' OR CommandLine LIKE '% aWV4I%' ESCAPE '\\' OR CommandLine LIKE '% IAA%' ESCAPE '\\' OR CommandLine LIKE '% IAB%' ESCAPE '\\' OR CommandLine LIKE '% UwB%' ESCAPE '\\' OR CommandLine LIKE '% cwB%' ESCAPE '\\')) OR (CommandLine LIKE '%.exe -ENCOD %' ESCAPE '\\' OR CommandLine LIKE '% BA^J e-%' ESCAPE '\\')) AND (NOT COALESCE((CommandLine LIKE '% -ExecutionPolicy remotesigned %' ESCAPE '\\'), 0))))"
+  ],
+  "rule_level": "high",
+  "tags": [
+    "attack.execution",
+    "attack.t1059.001"
+  ],
+  "count": 1
+,
+  "matches": [
+{"row_id":4,"Channel":"Microsoft-Windows-Sysmon/Operational","CommandLine":"\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -NonInteractive -EncodedCommand JABsAGUAZgB0ACAAPQAgADEAOAA7ACAAJAByAGkAZwBoAHQAIAA9ACAANwA7ACAAJABsAGUAZgB0ACAAKwAgACQAcgBpAGcAaAB0AA==","Company":"Microsoft Corporation","Computer":"WIN-DETECT-LAB","CurrentDirectory":"C:\\WINDOWS\\system32\\","Description":"Windows PowerShell 5.1","EventID":1,"EventRecordID":6397,"Execution_ProcessID":3556,"Execution_ThreadID":4860,"FileVersion":"10.0.26100.9818 (WinBuild.160101.0800)","Guid":"5770385F-C22A-43E0-BF4C-06F5698FFBD9","Hashes":"SHA256=D8F182560210D43BAAF767D482AD1DC1207372522E91413B9D5E515A875E552D","Image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","IntegrityLevel":"High","Keywords":"0x8000000000000000","Level":4,"LogonGuid":"C92827EA-DFBC-6B02-0F61-050000000000","LogonId":"0x5610f","Opcode":0,"OriginalFileName":"PowerShell.EXE","OriginalLogfile":"sysmon.evtx","ParentCommandLine":"\"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -ExecutionPolicy RemoteSigned -File C:\\Lab\\Run-Reports.ps1","ParentImage":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","ParentProcessGuid":"C92827EA-414C-6B03-7303-000000001200","ParentProcessId":5304,"ParentUser":"WIN-DETECT-LAB\\labadmin","ProcessGuid":"C92827EA-414F-6B03-7403-000000001200","ProcessId":2848,"Product":"Microsoft® Windows® Operating System","Provider_Name":"Microsoft-Windows-Sysmon","RuleName":"-","SHA256":"D8F182560210D43BAAF767D482AD1DC1207372522E91413B9D5E515A875E552D","SystemTime":"2026-11-22T19:23:59.780440Z","Task":1,"TerminalSessionId":1,"User":"WIN-DETECT-LAB\\labadmin","UserID":"S-1-5-18","UtcTime":"2026-11-22 19:23:59.765","Version":5}
+
+  ]
+}]

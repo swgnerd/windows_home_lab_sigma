@@ -1,0 +1,22 @@
+[{
+  "title": "Suspicious Encoded PowerShell Command Line",
+  "id": "ca2092a1-c273-4878-9b4b-0d60115bf5ea",
+  "description": "Detects suspicious powershell process starts with base64 encoded commands (e.g. Emotet)",
+  "sigmafile": "",
+  "sigma": [
+    "SELECT * FROM logs WHERE Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND (((Image LIKE '%\\\\powershell.exe' ESCAPE '\\' OR Image LIKE '%\\\\pwsh.exe' ESCAPE '\\') OR (OriginalFileName='PowerShell.EXE' OR OriginalFileName='pwsh.dll')) AND ((CommandLine LIKE '% -e%' ESCAPE '\\' AND (CommandLine LIKE '% JAB%' ESCAPE '\\' OR CommandLine LIKE '% SUVYI%' ESCAPE '\\' OR CommandLine LIKE '% SQBFAFgA%' ESCAPE '\\' OR CommandLine LIKE '% aQBlAHgA%' ESCAPE '\\' OR CommandLine LIKE '% aWV4I%' ESCAPE '\\' OR CommandLine LIKE '% IAA%' ESCAPE '\\' OR CommandLine LIKE '% IAB%' ESCAPE '\\' OR CommandLine LIKE '% UwB%' ESCAPE '\\' OR CommandLine LIKE '% cwB%' ESCAPE '\\')) OR (CommandLine LIKE '%.exe -ENCOD %' ESCAPE '\\' OR CommandLine LIKE '% BA^J e-%' ESCAPE '\\')) AND (NOT COALESCE((CommandLine LIKE '% -ExecutionPolicy remotesigned %' ESCAPE '\\'), 0))))"
+  ],
+  "rule_level": "high",
+  "tags": [
+    "attack.execution",
+    "attack.t1059.001"
+  ],
+  "count": 3
+,
+  "matches": [
+{"row_id":1,"Channel":"Microsoft-Windows-Sysmon/Operational","CommandLine":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand JABsAGEAYgBUAGUAeAB0ACAAPQAgACcATABBAEIALQBQAFMALQBDAEgARQBDAEsAJwA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAGwAYQBiAFQAZQB4AHQA","Computer":"FIXTURE","EventID":1,"EventRecordID":101,"Image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","OriginalFileName":"PowerShell.EXE","OriginalLogfile":"events.json","User":"FIXTURE\\analyst"}
+,{"row_id":5,"Channel":"Microsoft-Windows-Sysmon/Operational","CommandLine":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand JABsAGEAYgBUAGUAeAB0ACAAPQAgACcATABBAEIALQBQAFMALQBDAEgARQBDAEsAJwA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAGwAYQBiAFQAZQB4AHQA","Computer":"FIXTURE","EventID":1,"EventRecordID":105,"Image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","OriginalFileName":"PowerShell.EXE","OriginalLogfile":"events.json","User":"FIXTURE\\operator"}
+,{"row_id":6,"Channel":"Microsoft-Windows-Sysmon/Operational","CommandLine":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -EncodedCommand JABsAGEAYgBUAGUAeAB0ACAAPQAgACcATABBAEIALQBQAFMALQBDAEgARQBDAEsAJwA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAGwAYQBiAFQAZQB4AHQA","Computer":"FIXTURE","EventID":1,"EventRecordID":106,"Image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","OriginalLogfile":"events.json","User":"FIXTURE\\analyst"}
+
+  ]
+}]

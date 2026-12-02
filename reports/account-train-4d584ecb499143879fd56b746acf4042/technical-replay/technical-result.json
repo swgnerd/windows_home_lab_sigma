@@ -1,0 +1,104 @@
+{
+  "run_id": "acc-train-a02",
+  "attempt_number": 2,
+  "archive": "account-train-4d584ecb499143879fd56b746acf4042.zip",
+  "archive_sha256": "F85493708DF9B47CD61CE244ADD96B644A4299F8FCCF24BBFACDE4B4FFF18BD5",
+  "scope": "original exported action windows",
+  "formal_status": "INCOMPLETE",
+  "reason_en": "Local GUI creation produced a disabled account with FullName equal to its logon name. The recorded passport required an empty FullName.",
+  "target_name": "Office-7023",
+  "target_sid": "S-1-5-21-2182019664-868039093-837581420-1011",
+  "subject_sid": "S-1-5-21-2182019664-868039093-837581420-1001",
+  "security_4720_record_id": 23884,
+  "sysmon_1_record_id": 6813,
+  "rule_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "engine_sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+  "zircolite_summary": "zircolite/batch-e11255cdeae344b6851f7457dd1ce074/summary.json",
+  "results": [
+    {
+      "rule": "ACCOUNT-01",
+      "rule_sha256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "processed_events": 11,
+      "match_count": 1,
+      "matched_record_ids": [
+        23884
+      ],
+      "input_archive_entry": "acc-train-a02/export/security.evtx",
+      "input_sha256": "D759AB8B4112C33F32FD8D4BD346188F504FC7D1CE11271FD929A5171F6C5D9A",
+      "raw_result": "zircolite/batch-e11255cdeae344b6851f7457dd1ce074/acc-train-a02/ACCOUNT-01.json",
+      "raw_result_sha256": "58DBD7C9531F56F24DAE871F7325DAFBABF6CBA1786D1CDB1A6A549F444E9846"
+    },
+    {
+      "rule": "PS-01",
+      "rule_sha256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+      "processed_events": 4,
+      "match_count": 0,
+      "matched_record_ids": [],
+      "input_archive_entry": "acc-train-a02/export/sysmon.evtx",
+      "input_sha256": "8B708A81E9D66AAF5A16483FCC9D62283D2DC08C072BC85EC92FB1010AECC7B4",
+      "raw_result": "zircolite/batch-e11255cdeae344b6851f7457dd1ce074/acc-train-a02/PS-01.json",
+      "raw_result_sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "rule": "TASK-01",
+      "rule_sha256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+      "processed_events": 4,
+      "match_count": 0,
+      "matched_record_ids": [],
+      "input_archive_entry": "acc-train-a02/export/sysmon.evtx",
+      "input_sha256": "8B708A81E9D66AAF5A16483FCC9D62283D2DC08C072BC85EC92FB1010AECC7B4",
+      "raw_result": "zircolite/batch-e11255cdeae344b6851f7457dd1ce074/acc-train-a02/TASK-01.json",
+      "raw_result_sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    }
+  ],
+  "security_account_changes": [
+    {
+      "event_id": 4720,
+      "record_id": 23884,
+      "time_utc": "2026-11-22T20:14:49.3604173Z",
+      "display_name": "%%1793",
+      "old_uac": "0x0",
+      "new_uac": "0x15"
+    },
+    {
+      "event_id": 4722,
+      "record_id": 23885,
+      "time_utc": "2026-11-22T20:14:49.3608050Z",
+      "display_name": null,
+      "old_uac": null,
+      "new_uac": null
+    },
+    {
+      "event_id": 4738,
+      "record_id": 23886,
+      "time_utc": "2026-11-22T20:14:49.3608560Z",
+      "display_name": "Office-7023",
+      "old_uac": "0x15",
+      "new_uac": "0x10"
+    },
+    {
+      "event_id": 4738,
+      "record_id": 23888,
+      "time_utc": "2026-11-22T20:14:49.3740610Z",
+      "display_name": "Office-7023",
+      "old_uac": "0x10",
+      "new_uac": "0x10"
+    },
+    {
+      "event_id": 4725,
+      "record_id": 23891,
+      "time_utc": "2026-11-22T20:14:49.3876950Z",
+      "display_name": null,
+      "old_uac": null,
+      "new_uac": null
+    },
+    {
+      "event_id": 4738,
+      "record_id": 23892,
+      "time_utc": "2026-11-22T20:14:49.3877656Z",
+      "display_name": "Office-7023",
+      "old_uac": "0x10",
+      "new_uac": "0x11"
+    }
+  ]
+}

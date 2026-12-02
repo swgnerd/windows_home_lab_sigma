@@ -1,0 +1,31 @@
+{
+  "computer": "WIN-DETECT-LAB",
+  "observed_utc": "2026-11-23T00:04:30.7532440Z",
+  "source": "Windows Event Log channel configuration (EventLogConfiguration)",
+  "channels": [
+    {
+      "name": "Security",
+      "enabled": true,
+      "maximum_size_bytes": 20971520,
+      "retention_mode": "Circular"
+    },
+    {
+      "name": "Microsoft-Windows-Sysmon/Operational",
+      "enabled": true,
+      "maximum_size_bytes": 67108864,
+      "retention_mode": "Circular"
+    },
+    {
+      "name": "Microsoft-Windows-PowerShell/Operational",
+      "enabled": true,
+      "maximum_size_bytes": 15728640,
+      "retention_mode": "Circular"
+    },
+    {
+      "name": "Microsoft-Windows-TaskScheduler/Operational",
+      "enabled": false,
+      "maximum_size_bytes": 10485760,
+      "retention_mode": "Circular"
+    }
+  ]
+}

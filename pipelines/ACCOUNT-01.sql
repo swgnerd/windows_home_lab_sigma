@@ -1,0 +1,1 @@
+SELECT * FROM logs WHERE Channel='Security' AND EventID=4720

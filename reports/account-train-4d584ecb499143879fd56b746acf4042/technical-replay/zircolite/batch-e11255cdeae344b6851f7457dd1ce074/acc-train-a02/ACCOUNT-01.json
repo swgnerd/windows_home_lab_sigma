@@ -1,0 +1,20 @@
+[{
+  "title": "Local User Creation",
+  "id": "66b6be3d-55d0-4f47-9855-d69df21740ea",
+  "description": "Detects local user creation on Windows servers, which shouldn't happen in an Active Directory environment. Apply this Sigma Use Case on your Windows server logs and not on your DC logs.\n",
+  "sigmafile": "",
+  "sigma": [
+    "SELECT * FROM logs WHERE Channel='Security' AND EventID=4720"
+  ],
+  "rule_level": "low",
+  "tags": [
+    "attack.persistence",
+    "attack.t1136.001"
+  ],
+  "count": 1
+,
+  "matches": [
+{"row_id":2,"AccountExpires":"%%1794","ActivityID":"FE585E1D-7AD8-0002-A55E-58FED87ADD01","AllowedToDelegateTo":"-","Channel":"Security","Computer":"WIN-DETECT-LAB","DisplayName":"%%1793","EventID":4720,"EventRecordID":23884,"Execution_ProcessID":916,"Execution_ThreadID":1924,"Guid":"54849625-5478-4994-A5BA-3E3B0328C30D","HomeDirectory":"%%1793","HomePath":"%%1793","Keywords":"0x8020000000000000","Level":0,"LogonHours":"%%1797","NewUacValue":"0x15","OldUacValue":"0x0","Opcode":0,"OriginalLogfile":"security.evtx","PasswordLastSet":"%%1794","PrimaryGroupId":"513","PrivilegeList":"-","ProfilePath":"%%1793","Provider_Name":"Microsoft-Windows-Security-Auditing","SAMAccountName":"Office-7023","ScriptPath":"%%1793","SidHistory":"-","SubjectDomainName":"WIN-DETECT-LAB","SubjectLogonId":"0x5610f","SubjectUserName":"labadmin","SubjectUserSid":"S-1-5-21-2182019664-868039093-837581420-1001","SystemTime":"2026-11-22T20:14:49.360417Z","TargetDomainName":"WIN-DETECT-LAB","TargetSid":"S-1-5-21-2182019664-868039093-837581420-1011","TargetUserName":"Office-7023","Task":13824,"UserAccountControl":"\r\n\t\t%%2080\r\n\t\t%%2082\r\n\t\t%%2084","UserParameters":"%%1793","UserPrincipalName":"-","UserWorkstations":"%%1793","Version":0}
+
+  ]
+}]

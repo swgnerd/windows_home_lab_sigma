@@ -1,0 +1,16 @@
+﻿
+
+Path : C:\Lab\rules\upstream\win_security_user_creation.yml
+Hash : 07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85
+
+Path : C:\Lab\rules\adapted\win_security_user_creation_exclude_labadmin.yml
+Hash : 552DEAA6C7C754EDD37200C0DF315125C156FD54B41EE1606ACA7BC756123FD1
+
+Path : C:\Lab\evidence\account-gui-benign-01.evtx
+Hash : BC186A11148FF336D20C14E591EF1BDB6E2571C59D6083D0CF06751D9ACB7DA2
+
+Path : C:\Lab\evidence\account-net-attack-01.evtx
+Hash : 13808FB4085D084E3AFE985EC2F6459A7A41B97721EF450F09E22E944365E64D
+
+
+

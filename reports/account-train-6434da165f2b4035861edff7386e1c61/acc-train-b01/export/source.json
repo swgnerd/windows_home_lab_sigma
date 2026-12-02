@@ -1,0 +1,134 @@
+﻿{
+    "run_id":  "acc-train-b01",
+    "label":  "benign",
+    "method":  "cmd-create",
+    "account_name":  "Office-5917",
+    "target_sid":  "S-1-5-21-2182019664-868039093-837581420-1007",
+    "host":  "WIN-DETECT-LAB",
+    "user":  "WIN-DETECT-LAB\\labadmin",
+    "actor_sid":  "S-1-5-21-2182019664-868039093-837581420-1001",
+    "start_utc":  "2026-11-22T19:42:27.4373877Z",
+    "end_utc":  "2026-11-22T19:45:41.2541025Z",
+    "action_sha256":  "C907E5ED52B23CF06D89FA7F1C4911924E15D1DF8CEAAD1D7A2693FA4FBE0E46",
+    "window_start_utc":  "2026-11-22T19:42:22.4373877Z",
+    "window_end_utc":  "2026-11-22T19:45:46.2541025Z",
+    "audit_before":  {
+                         "observed_utc":  "2026-11-22T19:42:27.3421928Z",
+                         "success":  true,
+                         "exit_code":  0,
+                         "rows":  [
+                                      "Machine Name,Policy Target,Subcategory,Subcategory GUID,Inclusion Setting,Exclusion Setting",
+                                      "",
+                                      "WIN-DETECT-LAB,System,User Account Management,{0CCE9235-69AE-11D9-BED3-505054503030},Success,",
+                                      ""
+                                  ]
+                     },
+    "audit_after":  {
+                        "observed_utc":  "2026-11-22T19:45:47.2794025Z",
+                        "success":  true,
+                        "exit_code":  0,
+                        "rows":  [
+                                     "Machine Name,Policy Target,Subcategory,Subcategory GUID,Inclusion Setting,Exclusion Setting",
+                                     "",
+                                     "WIN-DETECT-LAB,System,User Account Management,{0CCE9235-69AE-11D9-BED3-505054503030},Success,",
+                                     ""
+                                 ]
+                    },
+    "security_context_id":  null,
+    "reference_id":  null,
+    "security_target_ids":  [
+                                23703
+                            ],
+    "security_target_events":  [
+                                   {
+                                       "record_id":  23703,
+                                       "target_name":  "Office-5917",
+                                       "target_sid":  "S-1-5-21-2182019664-868039093-837581420-1007",
+                                       "actor_sid":  "S-1-5-21-2182019664-868039093-837581420-1001",
+                                       "user":  "WIN-DETECT-LAB\\labadmin",
+                                       "time_utc":  "2026-11-22T19:42:35.7460695Z"
+                                   }
+                               ],
+    "security_other_4720_ids":  [
+
+                                ],
+    "security_ambiguous_ids":  [
+
+                               ],
+    "supporting_4104_ids":  [
+
+                            ],
+    "sysmon_target_ids":  [
+                              6614,
+                              6616,
+                              6617,
+                              6621,
+                              6622
+                          ],
+    "sysmon_target_events":  [
+                                 {
+                                     "record_id":  6614,
+                                     "pid":  10192,
+                                     "parent_pid":  3604,
+                                     "guid":  "{c92827ea-45a3-6b03-e103-000000001200}",
+                                     "parent_guid":  "{c92827ea-4597-6b03-de03-000000001200}",
+                                     "image":  "C:\\Windows\\System32\\cmd.exe",
+                                     "command_line":  "\"C:\\WINDOWS\\System32\\cmd.exe\" /D ",
+                                     "user":  "WIN-DETECT-LAB\\labadmin",
+                                     "time_utc":  "2026-11-22T19:42:27.4900000Z"
+                                 },
+                                 {
+                                     "record_id":  6616,
+                                     "pid":  3156,
+                                     "parent_pid":  10192,
+                                     "guid":  "{c92827ea-45a5-6b03-e303-000000001200}",
+                                     "parent_guid":  "{c92827ea-45a3-6b03-e103-000000001200}",
+                                     "image":  "C:\\Windows\\System32\\net.exe",
+                                     "command_line":  "net  user Office-5917 * /add /active:no",
+                                     "user":  "WIN-DETECT-LAB\\labadmin",
+                                     "time_utc":  "2026-11-22T19:42:29.0190000Z"
+                                 },
+                                 {
+                                     "record_id":  6617,
+                                     "pid":  3464,
+                                     "parent_pid":  3156,
+                                     "guid":  "{c92827ea-45a5-6b03-e403-000000001200}",
+                                     "parent_guid":  "{c92827ea-45a5-6b03-e303-000000001200}",
+                                     "image":  "C:\\Windows\\System32\\net1.exe",
+                                     "command_line":  "C:\\WINDOWS\\system32\\net1  user Office-5917 * /add /active:no",
+                                     "user":  "WIN-DETECT-LAB\\labadmin",
+                                     "time_utc":  "2026-11-22T19:42:29.0710000Z"
+                                 },
+                                 {
+                                     "record_id":  6621,
+                                     "pid":  4776,
+                                     "parent_pid":  10192,
+                                     "guid":  "{c92827ea-4631-6b03-e603-000000001200}",
+                                     "parent_guid":  "{c92827ea-45a3-6b03-e103-000000001200}",
+                                     "image":  "C:\\Windows\\System32\\net.exe",
+                                     "command_line":  "net  user Office-5917 * /add /active:no",
+                                     "user":  "WIN-DETECT-LAB\\labadmin",
+                                     "time_utc":  "2026-11-22T19:44:49.9920000Z"
+                                 },
+                                 {
+                                     "record_id":  6622,
+                                     "pid":  1756,
+                                     "parent_pid":  4776,
+                                     "guid":  "{c92827ea-4632-6b03-e703-000000001200}",
+                                     "parent_guid":  "{c92827ea-4631-6b03-e603-000000001200}",
+                                     "image":  "C:\\Windows\\System32\\net1.exe",
+                                     "command_line":  "C:\\WINDOWS\\system32\\net1  user Office-5917 * /add /active:no",
+                                     "user":  "WIN-DETECT-LAB\\labadmin",
+                                     "time_utc":  "2026-11-22T19:44:50.0180000Z"
+                                 }
+                             ],
+    "security_ready":  true,
+    "sysmon_ready":  true,
+    "problems":  [
+
+                 ],
+    "file_hashes":  {
+                        "security.evtx":  "BFCB12D3F1141F0D1FD72CF2A4C3A2C577B9D37C71B4A3979594353ED4D84DB3",
+                        "sysmon.evtx":  "8122CEC214428B8F4B4373AB1764C39E75ACFA7CC4AD50714CFB50F6F201E2E9"
+                    }
+}

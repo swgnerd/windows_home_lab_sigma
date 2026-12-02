@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.10649610008113086,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.06441150011960417,
+    "ingestion": 0.01953960000537336,
+    "indexes": 0.00043370004277676344,
+    "prefilter": 0.0,
+    "detection": 0.0022991999285295606,
+    "output": 1.600012183189392e-06,
+    "finalization": 0.0001113000325858593
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\AppData\\Local\\Temp\\b06-review-4ebd10e3e3ea460a9ddd2ba5f3a161c0\\export\\sysmon.evtx"
+      ],
+      "seconds": {
+        "setup": 1.7400016076862812e-05,
+        "ingestion": 0.01953960000537336,
+        "indexes": 0.00043370004277676344,
+        "prefilter": 0.0,
+        "detection": 0.0022991999285295606,
+        "output": 0.0,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 10,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 10,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 73.9140625,
+    "average_rss_mib": 73.2021484375,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.10649269993882626,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.06129240000154823,
+    "ingestion": 0.01954400003887713,
+    "indexes": 0.0004023000365123153,
+    "prefilter": 0.0,
+    "detection": 0.005831599934026599,
+    "output": 0.0002489000326022506,
+    "finalization": 0.0001849000109359622
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\AppData\\Local\\Temp\\b06-review-4ebd10e3e3ea460a9ddd2ba5f3a161c0\\export\\security-with-reference.evtx"
+      ],
+      "seconds": {
+        "setup": 1.8200022168457508e-05,
+        "ingestion": 0.01954400003887713,
+        "indexes": 0.0004023000365123153,
+        "prefilter": 0.0,
+        "detection": 0.005831599934026599,
+        "output": 0.0002470000181347132,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 2,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 2,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 73.94140625,
+    "average_rss_mib": 73.130859375,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

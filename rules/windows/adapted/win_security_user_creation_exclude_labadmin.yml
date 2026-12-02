@@ -1,0 +1,22 @@
+﻿title: LAB Local User Creation Excluding Labadmin
+id: 1f5d575b-d911-4350-a404-f86018f25099
+related:
+    - id: 66b6be3d-55d0-4f47-9855-d69df21740ea
+      type: derived
+status: experimental
+description: Lab hypothesis excluding account creation attributed to labadmin.
+references:
+    - https://raw.githubusercontent.com/SigmaHQ/sigma/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/builtin/security/win_security_user_creation.yml
+author: 'Lab adaptation; original rule by Patrick Bareiss'
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4720
+    filter_creator:
+        SubjectUserName: 'labadmin'
+    condition: selection and not filter_creator
+falsepositives:
+    - Authorised account creation by other users
+level: low

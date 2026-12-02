@@ -1,0 +1,22 @@
+[
+  {
+    "EventRecordID": 201,
+    "EventID": 1,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\schtasks.exe",
+    "User": "FIXTURE\\labadmin",
+    "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "CommandLine": "schtasks.exe /Create /TN \\LAB-DISABLED-FIXTURE /XML C:\\Lab\\fixture-disabled.xml"
+  },
+  {
+    "EventRecordID": 202,
+    "EventID": 1,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "Computer": "FIXTURE",
+    "Image": "C:\\Windows\\System32\\schtasks.exe",
+    "User": "FIXTURE\\labadmin",
+    "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "CommandLine": "schtasks.exe /Query /TN \\LAB-DISABLED-FIXTURE"
+  }
+]

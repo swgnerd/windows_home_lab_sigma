@@ -1,0 +1,50 @@
+﻿{
+    "run_id":  "acc-train-b01",
+    "dataset":  "train",
+    "label":  "benign",
+    "method":  "cmd-create",
+    "account_name":  "Office-5917",
+    "host":  "WIN-DETECT-LAB",
+    "user":  "WIN-DETECT-LAB\\labadmin",
+    "actor_sid":  "S-1-5-21-2182019664-868039093-837581420-1001",
+    "parent_pid":  3604,
+    "image":  "C:\\WINDOWS\\System32\\cmd.exe",
+    "arguments":  [
+                      "/D"
+                  ],
+    "operator_command":  "net user Office-5917 * /add /active:no",
+    "expected_description":  "",
+    "target_sid":  "S-1-5-21-2182019664-868039093-837581420-1007",
+    "before_exists":  false,
+    "before_sid":  null,
+    "after_exists":  true,
+    "after_enabled":  false,
+    "after_description":  "",
+    "after_group_sids":  [
+                             "S-1-5-32-545"
+                         ],
+    "process_id":  10192,
+    "start_utc":  "2026-11-22T19:42:27.4373877Z",
+    "end_utc":  "2026-11-22T19:45:41.2541025Z",
+    "stdout":  [
+
+               ],
+    "stderr":  [
+
+               ],
+    "observed_name":  null,
+    "action_exit_code":  2,
+    "action_success":  true,
+    "action_error":  null,
+    "audit_before":  {
+                         "observed_utc":  "2026-11-22T19:42:27.3421928Z",
+                         "success":  true,
+                         "exit_code":  0,
+                         "rows":  [
+                                      "Machine Name,Policy Target,Subcategory,Subcategory GUID,Inclusion Setting,Exclusion Setting",
+                                      "",
+                                      "WIN-DETECT-LAB,System,User Account Management,{0CCE9235-69AE-11D9-BED3-505054503030},Success,",
+                                      ""
+                                  ]
+                     }
+}

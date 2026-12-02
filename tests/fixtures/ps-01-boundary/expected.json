@@ -1,0 +1,32 @@
+[
+  {
+    "case": "encoded marker, reference",
+    "match": true,
+    "record": 101
+  },
+  {
+    "case": "reference text passed as plain command",
+    "match": false,
+    "record": 102
+  },
+  {
+    "case": "another benign encoded marker with the same output",
+    "match": false,
+    "record": 103
+  },
+  {
+    "case": "reference with CommandLine missing",
+    "match": false,
+    "record": 104
+  },
+  {
+    "case": "reference with a different user",
+    "match": true,
+    "record": 105
+  },
+  {
+    "case": "reference with OriginalFileName missing and Image retained",
+    "match": true,
+    "record": 106
+  }
+]

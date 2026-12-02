@@ -1,0 +1,102 @@
+{
+  "rule_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "engine_sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+  "provenance": "provenance.json",
+  "zircolite_summary": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/summary.json",
+  "runs": [
+    {
+      "run_id": "acc-train-a03",
+      "scope": "selected records only",
+      "account_name": "Office-3659",
+      "target_sid": "S-1-5-21-2182019664-868039093-837581420-1006",
+      "security_4720_record_id": 23696,
+      "sysmon_1_record_id": 6596,
+      "dataset_scoring_status": "supplemental",
+      "reason": "Original action was interrupted; full original run interval and post-action passport were not recorded.",
+      "results": [
+        {
+          "rule": "ACCOUNT-01",
+          "rule_sha256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+          "processed_events": 1,
+          "match_count": 1,
+          "matched_record_ids": [
+            23696
+          ],
+          "input_archive_entry": "4720.evtx",
+          "input_sha256": "A29D1814B672B7445CAA27C81BD41FA2DD161A82B7C5B8EB34149623E7AEE687",
+          "raw_result": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/acc-train-a03/ACCOUNT-01.json",
+          "raw_result_sha256": "21F39F2834DFEDE41B34E6482939197583639E86D99C5E43AD889907EFA0E2C9"
+        },
+        {
+          "rule": "PS-01",
+          "rule_sha256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+          "processed_events": 1,
+          "match_count": 0,
+          "matched_record_ids": [],
+          "input_archive_entry": "1.evtx",
+          "input_sha256": "3511711C6AE25EBF99C6074B9C6AA652343E7F32B9BA4D27CF3B34550112DD5F",
+          "raw_result": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/acc-train-a03/PS-01.json",
+          "raw_result_sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        },
+        {
+          "rule": "TASK-01",
+          "rule_sha256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+          "processed_events": 1,
+          "match_count": 0,
+          "matched_record_ids": [],
+          "input_archive_entry": "1.evtx",
+          "input_sha256": "3511711C6AE25EBF99C6074B9C6AA652343E7F32B9BA4D27CF3B34550112DD5F",
+          "raw_result": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/acc-train-a03/TASK-01.json",
+          "raw_result_sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        }
+      ]
+    },
+    {
+      "run_id": "acc-train-b02",
+      "scope": "original exported action windows",
+      "account_name": "Office-2468",
+      "target_sid": "S-1-5-21-2182019664-868039093-837581420-1008",
+      "security_4720_record_id": 23761,
+      "sysmon_1_record_id": 6643,
+      "dataset_scoring_status": "supplemental",
+      "reason": "GUI creation occurred; the strict object-state passport failed.",
+      "results": [
+        {
+          "rule": "ACCOUNT-01",
+          "rule_sha256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+          "processed_events": 14,
+          "match_count": 1,
+          "matched_record_ids": [
+            23761
+          ],
+          "input_archive_entry": "acc-train-b02/export/security.evtx",
+          "input_sha256": "67140189D2F761D67096BF5B7D0D6B0BC851647EBBCDC325AB8F111251BB79A2",
+          "raw_result": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/acc-train-b02/ACCOUNT-01.json",
+          "raw_result_sha256": "AD87F2D75D905CE50C879BDFB6FB2B24311068CEC4967C8A155CB8A9271BA359"
+        },
+        {
+          "rule": "PS-01",
+          "rule_sha256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+          "processed_events": 17,
+          "match_count": 0,
+          "matched_record_ids": [],
+          "input_archive_entry": "acc-train-b02/export/sysmon.evtx",
+          "input_sha256": "0941F474902E83B75E5E35CBD8A001904A19FEBAF2B25D1039EEF83168808945",
+          "raw_result": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/acc-train-b02/PS-01.json",
+          "raw_result_sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        },
+        {
+          "rule": "TASK-01",
+          "rule_sha256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+          "processed_events": 17,
+          "match_count": 0,
+          "matched_record_ids": [],
+          "input_archive_entry": "acc-train-b02/export/sysmon.evtx",
+          "input_sha256": "0941F474902E83B75E5E35CBD8A001904A19FEBAF2B25D1039EEF83168808945",
+          "raw_result": "zircolite/batch-6bbf5cefc9a746c796571b0bfb22f4d4/acc-train-b02/TASK-01.json",
+          "raw_result_sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        }
+      ]
+    }
+  ]
+}

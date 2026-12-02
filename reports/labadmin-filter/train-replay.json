@@ -1,0 +1,615 @@
+{
+  "rules": {
+    "upstream": {
+      "file": "rules/windows/upstream/win_security_user_creation.yml",
+      "sha256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "sql": "SELECT * FROM logs WHERE Channel='Security' AND EventID=4720"
+    },
+    "candidate": {
+      "file": "rules/windows/adapted/win_security_user_creation_exclude_labadmin.yml",
+      "sha256": "552DEAA6C7C754EDD37200C0DF315125C156FD54B41EE1606ACA7BC756123FD1",
+      "sql": "SELECT * FROM logs WHERE Channel='Security' AND (EventID=4720 AND (NOT COALESCE((SubjectUserName='labadmin'), 0)))"
+    }
+  },
+  "normalized_sha256": "D613C3BCE83AAF9D83BD3DB95525ACB2A9E96DB719ABA644AA50994E802A5706",
+  "runs": [
+    {
+      "run_id": "acc-train-a01",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security.evtx",
+      "export_sha256": "94D5EC732E00207890A7159399529029F5BEBFCF75AAED11223123D29A43C0C5",
+      "upstream": {
+        "target": [
+          23832
+        ],
+        "other": [],
+        "reference": []
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-a02",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security.evtx",
+      "export_sha256": "028711036D311642F904BC4206E4D330007630A60D42AF3BE808C986C20750C3",
+      "upstream": {
+        "target": [
+          24234
+        ],
+        "other": [],
+        "reference": []
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-a03",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security.evtx",
+      "export_sha256": "7882908E83407EAADFC4CF6928E386E2F04CBE64A8B99EE03AA21A16266C6EAD",
+      "upstream": {
+        "target": [
+          23963
+        ],
+        "other": [],
+        "reference": []
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-b01",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security.evtx",
+      "export_sha256": "BFCB12D3F1141F0D1FD72CF2A4C3A2C577B9D37C71B4A3979594353ED4D84DB3",
+      "upstream": {
+        "target": [
+          23703
+        ],
+        "other": [],
+        "reference": []
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-b02",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security.evtx",
+      "export_sha256": "B8FF32AE7CF614919C92DD3E6DA944C9A9A5B0617973640BDAB677721AB54ECA",
+      "upstream": {
+        "target": [
+          24128
+        ],
+        "other": [],
+        "reference": []
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-b03",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security.evtx",
+      "export_sha256": "E8D5D6EF21D4CD290BA7C85016203ADA5829956EC5E2F13ADC1DAA061C1615D3",
+      "upstream": {
+        "target": [
+          23772
+        ],
+        "other": [],
+        "reference": []
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-b04",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "80060DE146D9373D7D6681F7955BE373611341935F3E982209224162686F4B02",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23772
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-b05",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "7FB339429AE95E30407FAEBA48A5D31863C28D2D920C9ED423B6CF061474FBB8",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23772
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "acc-train-b06",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "E7AEEFD06D2979A1B7B856E52069376D9021D53AB06AA3E9379B1977314D7787",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "desk-train-b01",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "35493C9FDCDDF3003F84147B115306D7AB15D4D046BF1F61C1CF359D8CC38DCA",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          24012
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "desk-train-b02",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "35493C9FDCDDF3003F84147B115306D7AB15D4D046BF1F61C1CF359D8CC38DCA",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          24012
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-a01",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "AB7277658786A0E3656CD33F4AA51A0BF547D79A6154D6CCF41408442F91B158",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-a02",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "AB7277658786A0E3656CD33F4AA51A0BF547D79A6154D6CCF41408442F91B158",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-a03",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "AB7277658786A0E3656CD33F4AA51A0BF547D79A6154D6CCF41408442F91B158",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-b01",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "AB7277658786A0E3656CD33F4AA51A0BF547D79A6154D6CCF41408442F91B158",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-b02",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "AB7277658786A0E3656CD33F4AA51A0BF547D79A6154D6CCF41408442F91B158",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-b03",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "C1726A028308C359F39E2169384DF6757C9EFB02E8DCB9DF24042CE5C41570F2",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-b04",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "9BFE0C9B8630E53D082DB3CBB45A75BC6A16CA786C92066A8A65C20F539E3BB4",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-b05",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "648FBDDB50E7DC4074BD417B6776905AA9DF9A03E5B449A640D71448D15A62AE",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "ps-train-b06",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "EB7F1CCA66BA06B4DD57A2DEAF6E535056857BD9ACD594F498E08B1C696DB40D",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23134
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-a01",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "80F1695BF70AEB2FBF5A62CDF670C0569C4AA6539F2C2E9920158689A6D40BFF",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-a02",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "E33A14B90A6B412D1CAB897CFA0D682AED011FD4E502A33004C991C92EF46828",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-a03",
+      "label": "attack",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "1F3B5BE86E366BDFAC152983493FA4962EFDBEEDA0FA68973CE0D2C58C29ED4D",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-b01",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "42089D16B4C4579B0DBB6BD6A616A34BCAB5027163C01505F8043DAB6F3EE049",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-b02",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "3A864D79D9458EE27FF74EACCE2A7911F7CF5D4FAD3F8E68C57991F060E5B34D",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-b03",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "3F95C1E0088FFA6E262861CE5D94A8CF52073C9911BEE1F1869823AC66077B0F",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-b04",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "3F95C1E0088FFA6E262861CE5D94A8CF52073C9911BEE1F1869823AC66077B0F",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-b05",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "3F95C1E0088FFA6E262861CE5D94A8CF52073C9911BEE1F1869823AC66077B0F",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-b06",
+      "label": "benign",
+      "supplementary": false,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "3F95C1E0088FFA6E262861CE5D94A8CF52073C9911BEE1F1869823AC66077B0F",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    },
+    {
+      "run_id": "task-train-boundary-01",
+      "label": "benign",
+      "supplementary": true,
+      "export_file": "security-with-reference.evtx",
+      "export_sha256": "EE584EFBD4BE931B8551B37E2BDCA9986079CB4AD6D1E8954BA4DE757F1F0F4D",
+      "upstream": {
+        "target": [],
+        "other": [],
+        "reference": [
+          23884
+        ]
+      },
+      "candidate": {
+        "target": [],
+        "other": [],
+        "reference": []
+      }
+    }
+  ],
+  "fixtures": {
+    "events_sha256": "832BEAAC7365612E8638CFABA3E94A948514942569A6FC9B64EE0C7FB605C9C6",
+    "rows": 3,
+    "upstream": [
+      301
+    ],
+    "candidate": [
+      301
+    ]
+  },
+  "main_runs": 29,
+  "supplementary_runs": 1,
+  "main_totals": {
+    "upstream": {
+      "attack_flagged": 3,
+      "benign_flagged": 3,
+      "target": 6,
+      "other": 0,
+      "reference": 23
+    },
+    "candidate": {
+      "attack_flagged": 0,
+      "benign_flagged": 0,
+      "target": 0,
+      "other": 0,
+      "reference": 0
+    }
+  }
+}

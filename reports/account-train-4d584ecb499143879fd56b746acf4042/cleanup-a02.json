@@ -1,0 +1,15 @@
+{
+    "run_id":  "acc-train-a02",
+    "attempt_number":  2,
+    "batch_id":  "4d584ecb499143879fd56b746acf4042",
+    "name":  "Office-7023",
+    "target_sid":  "S-1-5-21-2182019664-868039093-837581420-1011",
+    "creation_record_id":  23884,
+    "actor_sid":  "S-1-5-21-2182019664-868039093-837581420-1001",
+    "start_utc":  "2026-11-22T20:28:41.9683540Z",
+    "checked_utc":  "2026-11-22T20:28:41.9948568Z",
+    "status":  "removed",
+    "before_enabled":  false,
+    "after_name_present":  false,
+    "after_sid_present":  false
+}

@@ -1,0 +1,1058 @@
+{
+    "dataset":  "test",
+    "baseline_equals_final":  true,
+    "freeze_sha256":  "0347F4E6D19CB67DF518D01A16CA8A4FBD58AE1E8D5FF831FCCF7523B0A98686",
+    "engine_sha256":  "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+    "planned_runs":  29,
+    "registered_runs":  29,
+    "verified_pairs":  87,
+    "missing_runs":  [
+
+                     ],
+    "results":  [
+                    {
+                        "run_id":  "acc-test-a01",
+                        "final_batch":  "batch-65e0c32d41c5466f83d351f3cea63f4b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security.evtx",
+                                          "input_sha256":  "E5A7707B31A9CF68DC8CB8AB3F1502DD81E07C4EFD91AD6008198BA8F28E569D",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  49,
+                                          "matching_record_ids":  [
+                                                                      24296
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "E3592A19E50D4DA9742E98D7ED00069DD005C71273EDDE0E3677538FEA3AC845",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  21,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "E3592A19E50D4DA9742E98D7ED00069DD005C71273EDDE0E3677538FEA3AC845",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  21,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-a02",
+                        "final_batch":  "batch-65e0c32d41c5466f83d351f3cea63f4b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security.evtx",
+                                          "input_sha256":  "889551236BF6021FE6F3AEA622B0BBA4E8680925C89181807B0C35566C74CB00",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  58,
+                                          "matching_record_ids":  [
+                                                                      24348
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "9752DF6A80BC1A00917959659123F7AD5631774FFDBA8F3CE43ED5A615E603AC",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  10,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "9752DF6A80BC1A00917959659123F7AD5631774FFDBA8F3CE43ED5A615E603AC",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  10,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-a03",
+                        "final_batch":  "batch-33911aa1f26c413eaeb4d6bc0e0f856b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security.evtx",
+                                          "input_sha256":  "9B04368BB2AD614F225DF6C7B74372D7780147FB9429B2A77EAB4BA87F8A76AD",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  93,
+                                          "matching_record_ids":  [
+                                                                      25105
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "FFF331905CD9EB747C960CB05681F53656523CDCDAB46783260512530FB90681",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  8,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "FFF331905CD9EB747C960CB05681F53656523CDCDAB46783260512530FB90681",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  8,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-b01",
+                        "final_batch":  "batch-65e0c32d41c5466f83d351f3cea63f4b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security.evtx",
+                                          "input_sha256":  "A4BE3B476C7B2F4E8CCE9F589728FFC165F5BF50EAD1FFEE65A443C9192A5D0C",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  53,
+                                          "matching_record_ids":  [
+                                                                      24503
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "16D13305AE86BE11DA37FC48B201B14E88E61703149D8B7DBA87CEE72500C3EE",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  10,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "16D13305AE86BE11DA37FC48B201B14E88E61703149D8B7DBA87CEE72500C3EE",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  10,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-b02",
+                        "final_batch":  "batch-65e0c32d41c5466f83d351f3cea63f4b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security.evtx",
+                                          "input_sha256":  "B323B777E47F747C2F944EE44D8BC098345899EC4B020AAD26AF764736935CBC",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  62,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "B8E258F1D063073C318242C84A2CADE842E3AAE49A9BBDC0346B5BB66A5CEA9D",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  30,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "B8E258F1D063073C318242C84A2CADE842E3AAE49A9BBDC0346B5BB66A5CEA9D",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  30,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-b03",
+                        "final_batch":  "batch-33911aa1f26c413eaeb4d6bc0e0f856b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security.evtx",
+                                          "input_sha256":  "E32B19236F01E1AC97E052AA5321900041E2AA564F8BC11BB222CA4B55122889",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  49,
+                                          "matching_record_ids":  [
+                                                                      25154
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "BC151F59F5C9A9A13B74E12370AF218C1AED44B3244A9FE9D4DA379947AA5B68",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  14,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "BC151F59F5C9A9A13B74E12370AF218C1AED44B3244A9FE9D4DA379947AA5B68",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  14,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-b04",
+                        "final_batch":  "batch-aa5abf8bd373462d8f9bdd76dc5be6f7",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "04CFB13CBDD4F8A630227F41FE0BDBBFC45CC29BB9EFB5017B95A811BBBAF15A",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  5,
+                                          "matching_record_ids":  [
+                                                                      25154
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "355817B4B12A13DC86CDABEFE662F6BF391F42FCE56D69C8A32B305D52BC7C15",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "355817B4B12A13DC86CDABEFE662F6BF391F42FCE56D69C8A32B305D52BC7C15",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-b05",
+                        "final_batch":  "batch-aa5abf8bd373462d8f9bdd76dc5be6f7",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "3FCEFBC11048310FFD30E91F957EDFD9C7C99769E5DF7BD44A513B0A39D73A3C",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+                                                                      25154
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "AE94EAD1D534F52171B255965C0906A90F52B97D9555BB80BC632ADBF8553E1B",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  14,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "AE94EAD1D534F52171B255965C0906A90F52B97D9555BB80BC632ADBF8553E1B",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  14,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "acc-test-b06",
+                        "final_batch":  "batch-aa5abf8bd373462d8f9bdd76dc5be6f7",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "23E126E784FEC66948C93A376AF07E83D74E9B10E7DA5DC03A59DCE2468C7931",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  3,
+                                          "matching_record_ids":  [
+                                                                      25154
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "73AFCACF6B8D0B1419953DC3D3C24F44D1D0B9033D6397A70BA5C97E14DF5D37",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  17,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "73AFCACF6B8D0B1419953DC3D3C24F44D1D0B9033D6397A70BA5C97E14DF5D37",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  17,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "desk-test-b01",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "4B2844F09DEF56620DDF9175F67D2387D7C4AFCA77A130A322220E5EF3A2E14B",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "1A63623FAD93A0165683962AD9A2A69655541D96341E460714FCD2942FE9A418",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  7,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "1A63623FAD93A0165683962AD9A2A69655541D96341E460714FCD2942FE9A418",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  7,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "desk-test-b02",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "4B2844F09DEF56620DDF9175F67D2387D7C4AFCA77A130A322220E5EF3A2E14B",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "99A55C243A61DB47CD3E69B411A722B39FEA8FF6858860477392B01822D862A2",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "99A55C243A61DB47CD3E69B411A722B39FEA8FF6858860477392B01822D862A2",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-a01",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "75BA93E43E7EA61297754A2F569AFCF06662A759D8E9DCACC02D6B49B2EF523F",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+                                                                      7334
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "75BA93E43E7EA61297754A2F569AFCF06662A759D8E9DCACC02D6B49B2EF523F",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-a02",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "716FF4DB8DA80BE27F769C36E12D656A5AD626862A4F1590BB3E8420AC0A9906",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  13,
+                                          "matching_record_ids":  [
+                                                                      7350
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "716FF4DB8DA80BE27F769C36E12D656A5AD626862A4F1590BB3E8420AC0A9906",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  13,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-a03",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "DEAD81EB6E228A9EF8E795914E81A28B3182222A53EA230E3883F99924636564",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+                                                                      7366
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "DEAD81EB6E228A9EF8E795914E81A28B3182222A53EA230E3883F99924636564",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-b01",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "E5A49E1130641039C0E0765A77F9A6C0D7F2A400EA590DB86538B9D68C7EF084",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+                                                                      7382
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "E5A49E1130641039C0E0765A77F9A6C0D7F2A400EA590DB86538B9D68C7EF084",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-b02",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "25679AF522A3AFF9D9FBA9C545C3D85871931837C3D4A119B11332FFA20ABFDC",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+                                                                      7398
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "25679AF522A3AFF9D9FBA9C545C3D85871931837C3D4A119B11332FFA20ABFDC",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-b03",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "17FFD4E5B2ED71999A3145848B48CEDBF9593D3D863987A6F160BCE2AC21503F",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "17FFD4E5B2ED71999A3145848B48CEDBF9593D3D863987A6F160BCE2AC21503F",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-b04",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "808DC9BB98D7ED52617788C5F0AD71EAFB20ECD032842BF5C6ABE2516A2AD223",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "808DC9BB98D7ED52617788C5F0AD71EAFB20ECD032842BF5C6ABE2516A2AD223",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-b05",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "E952CE5E275F12796964C258C5415BA03A8CBBC27116F077FB51D0B6F51F2080",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "E952CE5E275F12796964C258C5415BA03A8CBBC27116F077FB51D0B6F51F2080",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "ps-test-b06",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "28A8D6C9C0EE31CEA1CCAC96D15851DC80D6C82420AEA8A7E92696B2D85439D6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24234
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "BEE76CA33FF931E94EB55E4FE1E563469C5308F6D835EFBDC5051694C946CF99",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "BEE76CA33FF931E94EB55E4FE1E563469C5308F6D835EFBDC5051694C946CF99",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  16,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-a01",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "3768F8F92B6DA1CFDD0ACF553A561226F52B58109770A1877E61C9DCF9F66266",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "359C2C93E338E05C8ED71D1675C33C3362E7A7531C48B7B99AEB1C29117E0563",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "359C2C93E338E05C8ED71D1675C33C3362E7A7531C48B7B99AEB1C29117E0563",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+                                                                      8306
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-a02",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "98784967D548F63A9C8E049B41DF17F4929DB7A2F05CFFA5113BEA2E6FA4D91C",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "709D5217426FA88C8B018F36CE7BCF8D59A012B647B6CE1DED974EC8FAC7C4E3",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "709D5217426FA88C8B018F36CE7BCF8D59A012B647B6CE1DED974EC8FAC7C4E3",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+                                                                      8322
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-a03",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "B28EECE1774D19389B8DACBDD6049D9A4B6C8B41789CD23D1CC4B2594AF91FA6",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "A81D1CAB99E8A8FFA0C26E87748711D87E0212B695E8A549E8634016501A84A9",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "A81D1CAB99E8A8FFA0C26E87748711D87E0212B695E8A549E8634016501A84A9",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+                                                                      8336
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-b01",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "CAFAF909B6FC7374C73F97ECCF751A61433D1089102CAD5431DA167D0A3C697C",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "05BD809F60B921235EC37903AFC0057DA4648E5D1B3C92F84AD9A5954DBE5EB9",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "05BD809F60B921235EC37903AFC0057DA4648E5D1B3C92F84AD9A5954DBE5EB9",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+                                                                      8348
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-b02",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "F1FAC9EF6B2A03DB99EA8174FDAF483F250941CE0A0E87225A96C0426177C2BC",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "58383ECD238A5CEB846D0D2E50AF89AC525FD0D8D5536C9CCB03685D7B869BC9",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "58383ECD238A5CEB846D0D2E50AF89AC525FD0D8D5536C9CCB03685D7B869BC9",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  6,
+                                          "matching_record_ids":  [
+                                                                      8363
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-b03",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "4B2844F09DEF56620DDF9175F67D2387D7C4AFCA77A130A322220E5EF3A2E14B",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "37CE29276AA006F054C826F28BB42A40AAF781EA619BB7ACF7608723EB8E407C",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "37CE29276AA006F054C826F28BB42A40AAF781EA619BB7ACF7608723EB8E407C",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-b04",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "4B2844F09DEF56620DDF9175F67D2387D7C4AFCA77A130A322220E5EF3A2E14B",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "01D22D2CD782975246CCA1CCE2CF5D1A68CC8A747C342EA98229AE640C9DC370",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "01D22D2CD782975246CCA1CCE2CF5D1A68CC8A747C342EA98229AE640C9DC370",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-b05",
+                        "final_batch":  "batch-9fd9ce29c70349d4bbf52b4f6edb6d6b",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "4B2844F09DEF56620DDF9175F67D2387D7C4AFCA77A130A322220E5EF3A2E14B",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      24559
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "2832C3C0CB44AEC1263B111C53BC7CCD197DCF552E87B577C8E34F8A4DF81AF2",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "2832C3C0CB44AEC1263B111C53BC7CCD197DCF552E87B577C8E34F8A4DF81AF2",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  4,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    },
+                    {
+                        "run_id":  "task-test-b06",
+                        "final_batch":  "batch-aa5abf8bd373462d8f9bdd76dc5be6f7",
+                        "rules":  [
+                                      {
+                                          "rule":  "ACCOUNT-01",
+                                          "input":  "security-with-reference.evtx",
+                                          "input_sha256":  "E0960A87AA862B7D0C772D23216A0DE31D11431512DEFB5401C60706725EB8AC",
+                                          "rule_sha256":  "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+                                          "events":  1,
+                                          "matching_record_ids":  [
+                                                                      25154
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "PS-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "10CF569303DC62033730CF49CC36700EB9598D02E34FC4A876C8A5DAB483ABCC",
+                                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      },
+                                      {
+                                          "rule":  "TASK-01",
+                                          "input":  "sysmon.evtx",
+                                          "input_sha256":  "10CF569303DC62033730CF49CC36700EB9598D02E34FC4A876C8A5DAB483ABCC",
+                                          "rule_sha256":  "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+                                          "events":  2,
+                                          "matching_record_ids":  [
+
+                                                                  ]
+                                      }
+                                  ]
+                    }
+                ]
+}

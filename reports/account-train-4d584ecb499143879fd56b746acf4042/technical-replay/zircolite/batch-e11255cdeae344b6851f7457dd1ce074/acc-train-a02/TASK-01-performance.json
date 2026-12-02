@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.16123099997639656,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.106339699937962,
+    "ingestion": 0.03107029991224408,
+    "indexes": 0.0004833000712096691,
+    "prefilter": 0.0,
+    "detection": 0.002840599976480007,
+    "output": 2.400018274784088e-06,
+    "finalization": 0.0001354999840259552
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-4d584ecb499143879fd56b746acf4042\\technical-replay\\inputs\\acc-train-a02\\export\\sysmon.evtx"
+      ],
+      "seconds": {
+        "setup": 2.1999934688210487e-05,
+        "ingestion": 0.03107029991224408,
+        "indexes": 0.0004833000712096691,
+        "prefilter": 0.0,
+        "detection": 0.002840599976480007,
+        "output": 0.0,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 4,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 4,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 73.69140625,
+    "average_rss_mib": 72.70859375,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

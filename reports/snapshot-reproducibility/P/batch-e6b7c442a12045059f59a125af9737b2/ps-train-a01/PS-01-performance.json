@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.21169930009637028,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.14311529998667538,
+    "ingestion": 0.037316700094379485,
+    "indexes": 0.00042259995825588703,
+    "prefilter": 0.0,
+    "detection": 0.007699500070884824,
+    "output": 0.0002277999883517623,
+    "finalization": 0.0002570999786257744
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\data\\raw\\ps-train-a01\\export\\sysmon.evtx"
+      ],
+      "seconds": {
+        "setup": 2.259993925690651e-05,
+        "ingestion": 0.037316700094379485,
+        "indexes": 0.00042259995825588703,
+        "prefilter": 0.0,
+        "detection": 0.007699500070884824,
+        "output": 0.0002231999533250928,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 5,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 5,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 74.546875,
+    "average_rss_mib": 73.21875,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

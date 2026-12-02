@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.19836809998378158,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.12323439994361252,
+    "ingestion": 0.04075139993801713,
+    "indexes": 0.0005994000239297748,
+    "prefilter": 0.0,
+    "detection": 0.008908200194127858,
+    "output": 0.000498299952596426,
+    "finalization": 0.0002834999468177557
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\data\\raw\\ps-train-a01\\export\\security-with-reference.evtx"
+      ],
+      "seconds": {
+        "setup": 2.0999927073717117e-05,
+        "ingestion": 0.04075139993801713,
+        "indexes": 0.0005994000239297748,
+        "prefilter": 0.0,
+        "detection": 0.008908200194127858,
+        "output": 0.0004949999274685979,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 3,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 3,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 73.8828125,
+    "average_rss_mib": 72.81796875,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

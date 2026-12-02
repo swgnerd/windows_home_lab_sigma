@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.11959530005697161,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.06737599999178201,
+    "ingestion": 0.026237500016577542,
+    "indexes": 0.00046410004142671824,
+    "prefilter": 0.0,
+    "detection": 0.005993999890051782,
+    "output": 0.00035610003396868706,
+    "finalization": 0.000380899989977479
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\acc-train-b01\\export\\security.evtx"
+      ],
+      "seconds": {
+        "setup": 1.7400016076862812e-05,
+        "ingestion": 0.026237500016577542,
+        "indexes": 0.00046410004142671824,
+        "prefilter": 0.0,
+        "detection": 0.005993999890051782,
+        "output": 0.0003532000118866563,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\AppData\\Local\\Temp\\b01-scorer-layout-6f34367e032c4dc69b9ca09647c36b3c\\tools\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 55,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 55,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 74.15234375,
+    "average_rss_mib": 72.931640625,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

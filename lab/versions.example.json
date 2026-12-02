@@ -1,0 +1,11 @@
+{
+  "windows_build": "TODO",
+  "hypervisor_version": "TODO",
+  "sysmon_version": "TODO",
+  "sysmon_config_sha256": "TODO",
+  "atomic_red_team_commit": "TODO",
+  "invoke_atomic_red_team_version": "TODO",
+  "python_version": "TODO",
+  "sigma_cli_version": "TODO",
+  "sqlite_backend_version": "TODO"
+}

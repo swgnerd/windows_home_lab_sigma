@@ -1,0 +1,80 @@
+{
+  "dataset": "train",
+  "rule_source_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "engine_sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+  "rejected_run_ids": [],
+  "results": [
+    {
+      "RunId": "acc-train-a03",
+      "Rule": "ACCOUNT-01",
+      "RuleSHA256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-a03\\export\\security.evtx",
+      "InputSHA256": "A29D1814B672B7445CAA27C81BD41FA2DD161A82B7C5B8EB34149623E7AEE687",
+      "Status": "MATCHES",
+      "Events": 1,
+      "MatchCount": 1,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\zircolite\\batch-6bbf5cefc9a746c796571b0bfb22f4d4\\acc-train-a03\\ACCOUNT-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "acc-train-a03",
+      "Rule": "PS-01",
+      "RuleSHA256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-a03\\export\\sysmon.evtx",
+      "InputSHA256": "3511711C6AE25EBF99C6074B9C6AA652343E7F32B9BA4D27CF3B34550112DD5F",
+      "Status": "NO_MATCH",
+      "Events": 1,
+      "MatchCount": 0,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\zircolite\\batch-6bbf5cefc9a746c796571b0bfb22f4d4\\acc-train-a03\\PS-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "acc-train-a03",
+      "Rule": "TASK-01",
+      "RuleSHA256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-a03\\export\\sysmon.evtx",
+      "InputSHA256": "3511711C6AE25EBF99C6074B9C6AA652343E7F32B9BA4D27CF3B34550112DD5F",
+      "Status": "NO_MATCH",
+      "Events": 1,
+      "MatchCount": 0,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\zircolite\\batch-6bbf5cefc9a746c796571b0bfb22f4d4\\acc-train-a03\\TASK-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "acc-train-b02",
+      "Rule": "ACCOUNT-01",
+      "RuleSHA256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-b02\\export\\security.evtx",
+      "InputSHA256": "67140189D2F761D67096BF5B7D0D6B0BC851647EBBCDC325AB8F111251BB79A2",
+      "Status": "MATCHES",
+      "Events": 14,
+      "MatchCount": 1,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\zircolite\\batch-6bbf5cefc9a746c796571b0bfb22f4d4\\acc-train-b02\\ACCOUNT-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "acc-train-b02",
+      "Rule": "PS-01",
+      "RuleSHA256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-b02\\export\\sysmon.evtx",
+      "InputSHA256": "0941F474902E83B75E5E35CBD8A001904A19FEBAF2B25D1039EEF83168808945",
+      "Status": "NO_MATCH",
+      "Events": 17,
+      "MatchCount": 0,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\zircolite\\batch-6bbf5cefc9a746c796571b0bfb22f4d4\\acc-train-b02\\PS-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "acc-train-b02",
+      "Rule": "TASK-01",
+      "RuleSHA256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-b02\\export\\sysmon.evtx",
+      "InputSHA256": "0941F474902E83B75E5E35CBD8A001904A19FEBAF2B25D1039EEF83168808945",
+      "Status": "NO_MATCH",
+      "Events": 17,
+      "MatchCount": 0,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\zircolite\\batch-6bbf5cefc9a746c796571b0bfb22f4d4\\acc-train-b02\\TASK-01",
+      "Detail": ""
+    }
+  ]
+}

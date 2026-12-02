@@ -1,0 +1,41 @@
+{
+  "rule_id": "ca2092a1-c273-4878-9b4b-0d60115bf5ea",
+  "title": "Suspicious Encoded PowerShell Command Line",
+  "source_url": "https://raw.githubusercontent.com/SigmaHQ/sigma/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd.yml",
+  "source_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "sha256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+  "retrieved_at_utc": "2026-11-22T13:04:35.122671Z",
+  "license": "Detection Rule License (DRL) 1.1",
+  "license_url": "https://github.com/SigmaHQ/Detection-Rule-License",
+  "license_notice": "SigmaHQ-LICENSE.txt",
+  "author": "Florian Roth (Nextron Systems), Markus Neis, Jonhnathan Ribeiro, Daniil Yugoslavskiy, Anton Kutepov, oscd.community",
+  "upstream_status": "test",
+  "upstream_modified": "2023-04-06",
+  "scenario": "PS-01",
+  "logsource": {
+    "category": "process_creation",
+    "product": "windows"
+  },
+  "planned_pipelines": [
+    "sysmon",
+    "windows-logsources"
+  ],
+  "planned_primary_channel": "Microsoft-Windows-Sysmon/Operational",
+  "planned_primary_event_id": 1,
+  "guest_import_status": "inferred_from_reported_successful_positive_control",
+  "guest_execution_status": "both_controls_passed_reported_by_user",
+  "conversion_status": "inferred_working_from_reported_positive_control",
+  "guest_artifacts_independently_reviewed": false,
+  "reported_positive_run_id": "ps-encoded-positive-01",
+  "user_report": "запустил положительную проверку все успешно что дальше",
+  "reported_source_event_record_id": null,
+  "reported_supporting_4104_found": null,
+  "negative_control_status": "passed_reported_by_user",
+  "reported_negative_control": {
+    "run_id": "ps-plain-negative-01",
+    "processing_status": "complete",
+    "detections": [],
+    "report_saved": true,
+    "manifest_hash_count": 8
+  }
+}

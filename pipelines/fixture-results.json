@@ -1,0 +1,51 @@
+[
+  {
+    "rule": "ACCOUNT-01",
+    "fixture": "tests/fixtures/account-01-controls/events.json",
+    "fixture_sha256": "832BEAAC7365612E8638CFABA3E94A948514942569A6FC9B64EE0C7FB605C9C6",
+    "sql_sha256": "E1D62D5BFBBB4D0A6FA4AC4AD2461B3EE95702ED7F1DEC42E5FEFC6E5F53DCF5",
+    "decoded": 3,
+    "expected_ids": [
+      301
+    ],
+    "actual_ids": [
+      301
+    ],
+    "status": "complete",
+    "rules_pruned": 0
+  },
+  {
+    "rule": "PS-01",
+    "fixture": "tests/fixtures/ps-01-boundary/events.json",
+    "fixture_sha256": "3CE2C88F0A5B7F545CDF38772EF562910B66BF9FBB6CEF93B5FD4F9B6E92F1E6",
+    "sql_sha256": "457243335B040B0FBCC37CE96AD043F6C699F7D9C9776290E6DA947C1BC9C4E7",
+    "decoded": 6,
+    "expected_ids": [
+      101,
+      105,
+      106
+    ],
+    "actual_ids": [
+      101,
+      105,
+      106
+    ],
+    "status": "complete",
+    "rules_pruned": 0
+  },
+  {
+    "rule": "TASK-01",
+    "fixture": "tests/fixtures/task-01-controls/events.json",
+    "fixture_sha256": "35019CDD420223B9364A632A38B9D61CF3143220A7FC52888EFC531AA517A9E3",
+    "sql_sha256": "D5759BC513BD4BAAA34DC47CDA974F7E9671C8EB17F17406D0E28747D0CD5E31",
+    "decoded": 2,
+    "expected_ids": [
+      201
+    ],
+    "actual_ids": [
+      201
+    ],
+    "status": "complete",
+    "rules_pruned": 0
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.1558141999412328,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.09275559999514371,
+    "ingestion": 0.03429760015569627,
+    "indexes": 0.000489699887111783,
+    "prefilter": 0.0,
+    "detection": 0.006086999899707735,
+    "output": 0.0001996000064536929,
+    "finalization": 0.00018069997895509005
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-4d584ecb499143879fd56b746acf4042\\technical-replay\\inputs\\acc-train-a02\\export\\security.evtx"
+      ],
+      "seconds": {
+        "setup": 1.880002673715353e-05,
+        "ingestion": 0.03429760015569627,
+        "indexes": 0.000489699887111783,
+        "prefilter": 0.0,
+        "detection": 0.006086999899707735,
+        "output": 0.00019770010840147734,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 11,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 11,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 74.24609375,
+    "average_rss_mib": 73.425,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

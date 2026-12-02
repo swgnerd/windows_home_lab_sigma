@@ -1,0 +1,5 @@
+[
+  {"EventRecordID":301,"Channel":"Security","EventID":4720,"Computer":"FIXTURE","Provider_Name":"Microsoft-Windows-Security-Auditing","SubjectUserName":"operator","TargetUserName":"sample"},
+  {"EventRecordID":302,"Channel":"Security","EventID":4726,"Computer":"FIXTURE","Provider_Name":"Microsoft-Windows-Security-Auditing","SubjectUserName":"operator","TargetUserName":"sample"},
+  {"EventRecordID":303,"Channel":"Application","EventID":4720,"Computer":"FIXTURE","Provider_Name":"FixtureProvider"}
+]

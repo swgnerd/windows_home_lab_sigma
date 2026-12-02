@@ -1,0 +1,38 @@
+[
+  {
+    "run_id": "acc-train-a03",
+    "archive": "account-review-e065191a387e4757a5f5f8570e6fb9da.zip",
+    "archive_sha256": "8F1F244E39BF53D73398FA61DCE3FC7E8F921BE3F69E0F8EA60A3D23A8C296E3",
+    "archive_entry": "1.evtx",
+    "input_alias": "sysmon.evtx",
+    "input_sha256": "3511711C6AE25EBF99C6074B9C6AA652343E7F32B9BA4D27CF3B34550112DD5F",
+    "scope": "Selected records in retrospectively bounded interval"
+  },
+  {
+    "run_id": "acc-train-a03",
+    "archive": "account-review-e065191a387e4757a5f5f8570e6fb9da.zip",
+    "archive_sha256": "8F1F244E39BF53D73398FA61DCE3FC7E8F921BE3F69E0F8EA60A3D23A8C296E3",
+    "archive_entry": "4720.evtx",
+    "input_alias": "security.evtx",
+    "input_sha256": "A29D1814B672B7445CAA27C81BD41FA2DD161A82B7C5B8EB34149623E7AEE687",
+    "scope": "Selected records in retrospectively bounded interval"
+  },
+  {
+    "run_id": "acc-train-b02",
+    "archive": "account-train-6434da165f2b4035861edff7386e1c61.zip",
+    "archive_sha256": "3683A26CDBFDD2213EC1E8E891C4987344E324B39F0A8E38F78149C308026AD2",
+    "archive_entry": "acc-train-b02/export/sysmon.evtx",
+    "input_alias": "sysmon.evtx",
+    "input_sha256": "0941F474902E83B75E5E35CBD8A001904A19FEBAF2B25D1039EEF83168808945",
+    "scope": "Original exported Security and Sysmon action windows"
+  },
+  {
+    "run_id": "acc-train-b02",
+    "archive": "account-train-6434da165f2b4035861edff7386e1c61.zip",
+    "archive_sha256": "3683A26CDBFDD2213EC1E8E891C4987344E324B39F0A8E38F78149C308026AD2",
+    "archive_entry": "acc-train-b02/export/security.evtx",
+    "input_alias": "security.evtx",
+    "input_sha256": "67140189D2F761D67096BF5B7D0D6B0BC851647EBBCDC325AB8F111251BB79A2",
+    "scope": "Original exported Security and Sysmon action windows"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "run_id": "acc-train-b06",
+  "batch_id": "4d584ecb499143879fd56b746acf4042",
+  "kind": "case-only GUI name review",
+  "reviewed_utc": "2026-11-22T20:22:10.8429064Z",
+  "source_archive_sha256": "F85493708DF9B47CD61CE244ADD96B644A4299F8FCCF24BBFACDE4B4FFF18BD5",
+  "original_action_sha256": "1D4A942DB1045D9D784B140BADEE07FEB71882E59386BAC46667702318E11E18",
+  "original_source_path_in_archive": "acc-train-b06/export/source.json",
+  "original_source_sha256": "6816B80DFBF8A4CE5B82A9611C17663A8EF6A95DD68E11D2F035EE5946DD4F3B",
+  "corrected_source_sha256": "6816B80DFBF8A4CE5B82A9611C17663A8EF6A95DD68E11D2F035EE5946DD4F3B",
+  "original_comparison_sha256": "55779E85192AA628110CB0F8643F195BD220D9188BDE0615C5EB78EDE125D0D1",
+  "resolution": "The operator reported LABADMIN after viewing the local account list. OrdinalIgnoreCase identifies labadmin with the same account SID before and after the observation. The saved MMC event matches the recorded process, actor and lusrmgr.msc console.",
+  "observed_name": "LABADMIN",
+  "expected_name": "labadmin",
+  "actor_sid": "S-1-5-21-2182019664-868039093-837581420-1001",
+  "before_sid": "S-1-5-21-2182019664-868039093-837581420-1001",
+  "after_sid": "S-1-5-21-2182019664-868039093-837581420-1001",
+  "original_action_success": false,
+  "original_action_error": "Введённое имя отличается от контрольной записи.",
+  "sysmon_target_record_ids": [
+    6823
+  ],
+  "security_target_record_ids": [],
+  "security_reference_record_id": 23884,
+  "engine_sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+  "scorer_sha256": "4DC530057841D5AB1987ECCA3064AD7F3CE1E846389CEC132888D72F1AE8931D",
+  "raw_input_sha256": {
+    "security-with-reference.evtx": "E7AEEFD06D2979A1B7B856E52069376D9021D53AB06AA3E9379B1977314D7787",
+    "security.evtx": "CD371D94091C49A6E01F2B01B43B04CA1AF6FA4E5CA06D60832D60FF454C36A3",
+    "sysmon.evtx": "3ACEFCCE892E0432FEFB25A938E45815CB705EB581F25D6550613AC2E369F2A8"
+  },
+  "results": [
+    {
+      "Rule": "ACCOUNT-01",
+      "Status": "PASS",
+      "TargetHits": 0,
+      "OtherHits": 0,
+      "ReferenceHits": 1,
+      "ProcessedEvents": 2
+    },
+    {
+      "Rule": "PS-01",
+      "Status": "PASS",
+      "TargetHits": 0,
+      "OtherHits": 0,
+      "ReferenceHits": 0,
+      "ProcessedEvents": 10
+    },
+    {
+      "Rule": "TASK-01",
+      "Status": "PASS",
+      "TargetHits": 0,
+      "OtherHits": 0,
+      "ReferenceHits": 0,
+      "ProcessedEvents": 10
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "rule_id": "92626ddd-662c-49e3-ac59-f6535f12d189",
+  "title": "Scheduled Task Creation Via Schtasks.EXE",
+  "source_url": "https://raw.githubusercontent.com/SigmaHQ/sigma/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_schtasks_creation.yml",
+  "source_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "sha256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+  "retrieved_at_utc": "2026-11-22T13:04:35.1574212Z",
+  "license": "Detection Rule License (DRL) 1.1",
+  "license_url": "https://github.com/SigmaHQ/Detection-Rule-License",
+  "license_notice": "SigmaHQ-LICENSE.txt",
+  "author": "Florian Roth (Nextron Systems)",
+  "upstream_status": "test",
+  "upstream_modified": "2025-10-22",
+  "scenario": "TASK-01",
+  "logsource": {
+    "category": "process_creation",
+    "product": "windows"
+  },
+  "planned_pipelines": [
+    "sysmon",
+    "windows-logsources"
+  ],
+  "planned_primary_channel": "Microsoft-Windows-Sysmon/Operational",
+  "planned_primary_event_id": 1,
+  "guest_import_status": "hash_match_reported_by_user",
+  "guest_collection_status": "create_exit_0_query_exit_0_cleanup_verified_by_user",
+  "guest_execution_status": "both_controls_passed_reported_by_user",
+  "reported_guest_controls": {
+    "task-schtasks-create-control-01": {"outcome": "PASS", "sysmon_record_id_present": true, "target_hits": 1, "security_4698_count": 1},
+    "task-schtasks-query-control-01": {"outcome": "PASS", "sysmon_record_id_present": true, "target_hits": 0, "security_4698_count": 0}
+  },
+  "guest_comparison_json_saved_reported_by_user": true,
+  "conversion_status": "verified_on_host_with_zircolite_4.7.1",
+  "host_fixture_report": "reports/task-01-fixtures/README.md",
+  "guest_artifacts_independently_reviewed": false
+}

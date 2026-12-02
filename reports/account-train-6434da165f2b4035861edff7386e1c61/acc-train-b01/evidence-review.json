@@ -1,0 +1,55 @@
+﻿{
+    "run_id":  "acc-train-b01",
+    "batch_id":  "6434da165f2b4035861edff7386e1c61",
+    "kind":  "supplemental replay of saved EVTX",
+    "reviewed_utc":  "2026-11-22T19:55:54.2721688Z",
+    "source_archive_sha256":  "3683A26CDBFDD2213EC1E8E891C4987344E324B39F0A8E38F78149C308026AD2",
+    "original_source_sha256":  "75DBA4A39233AB37489BDCFC2FE45C1A65376E0494E1395CB2703206E8E62C26",
+    "original_source_path_in_archive":  "acc-train-b01/export/source.json",
+    "corrected_source_sha256":  "67A24AAE1B362B6C4CF5A392D6FFE8B86E21808A16034AFA543AA250FB7B9FCB",
+    "matcher_source_sha256":  "FAE1BD890EFDD37B95ABE903A5AA4831A8011E261B5A13950E93A317FA5835D3",
+    "engine_sha256":  "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+    "original_process_status":  "INCOMPLETE",
+    "resolution":  "Two matching net.exe children were observed under the measured cmd.exe. All matching attempts and their net1.exe children fell in the same action window. Security identifies one newly created account. Per-attempt success is undetermined.",
+    "net_process_count":  2,
+    "sysmon_target_record_ids":  [
+                                     6614,
+                                     6616,
+                                     6617,
+                                     6621,
+                                     6622
+                                 ],
+    "security_target_record_ids":  [
+                                       23703
+                                   ],
+    "raw_input_sha256":  {
+                             "security.evtx":  "BFCB12D3F1141F0D1FD72CF2A4C3A2C577B9D37C71B4A3979594353ED4D84DB3",
+                             "sysmon.evtx":  "8122CEC214428B8F4B4373AB1764C39E75ACFA7CC4AD50714CFB50F6F201E2E9"
+                         },
+    "results":  [
+                    {
+                        "Rule":  "ACCOUNT-01",
+                        "Status":  "PASS",
+                        "TargetHits":  1,
+                        "OtherHits":  0,
+                        "ReferenceHits":  0,
+                        "ProcessedEvents":  55
+                    },
+                    {
+                        "Rule":  "PS-01",
+                        "Status":  "PASS",
+                        "TargetHits":  0,
+                        "OtherHits":  0,
+                        "ReferenceHits":  0,
+                        "ProcessedEvents":  17
+                    },
+                    {
+                        "Rule":  "TASK-01",
+                        "Status":  "PASS",
+                        "TargetHits":  0,
+                        "OtherHits":  0,
+                        "ReferenceHits":  0,
+                        "ProcessedEvents":  17
+                    }
+                ]
+}

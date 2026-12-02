@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "wall_seconds": 0.15924000006634742,
+  "stage_time_scope": "sum of exclusive stages across workers plus parent stages; workers may overlap",
+  "stage_seconds": {
+    "setup": 0.10514890006743371,
+    "ingestion": 0.03075400006491691,
+    "indexes": 0.00043100002221763134,
+    "prefilter": 0.0,
+    "detection": 0.0022972000297158957,
+    "output": 1.800013706088066e-06,
+    "finalization": 0.0001246999017894268
+  },
+  "files": [
+    {
+      "sources": [
+        "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\account-train-6434da165f2b4035861edff7386e1c61\\technical-replay\\inputs\\acc-train-a03\\export\\sysmon.evtx"
+      ],
+      "seconds": {
+        "setup": 2.2000051103532314e-05,
+        "ingestion": 0.03075400006491691,
+        "indexes": 0.00043100002221763134,
+        "prefilter": 0.0,
+        "detection": 0.0022972000297158957,
+        "output": 0.0,
+        "finalization": 0.0
+      },
+      "flattening": {
+        "requested": "auto",
+        "selected": "cython",
+        "module": "zircolite._flatten_native",
+        "path": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\vendor\\Zircolite-4.7.1-windows-x64\\_internal\\zircolite\\_flatten_native.cp314-win_amd64.pyd"
+      },
+      "prefilter": [
+        {
+          "requested": "off",
+          "reason": "disabled"
+        }
+      ],
+      "events": 1,
+      "filtered_events": 0,
+      "time_filtered_events": 0,
+      "status": "complete",
+      "pruned_rules": 0,
+      "rule_errors": {},
+      "correlation_diagnostics": {}
+    }
+  ],
+  "settings": {
+    "executor_requested": "auto",
+    "executor_selected": "sequential",
+    "workers": 1,
+    "flatten_backend": "auto",
+    "rule_prefilter": "off",
+    "working_db": "memory"
+  },
+  "events": 1,
+  "filtered_events": 0,
+  "time_filtered_events": 0,
+  "memory": {
+    "sampled_peak_rss_mib": 73.8515625,
+    "average_rss_mib": 72.9046875,
+    "scope": "process-tree",
+    "complete_scope": true,
+    "sample_interval_seconds": 0.1
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "observed_utc": "2026-11-22T20:59:34.1148110Z",
+  "windows_build": "26300.9974",
+  "hypervisor_version": "7.2.16",
+  "sysmon_version": "10.0.26100.8521 (WinBuild.160101.0800)",
+  "sysmon_config_sha256": "A01594B9BFA179FE939203B20389FE9F9EBCAFFCC66CBDE27F991743EA7E4DEB",
+  "atomic_red_team_commit": null,
+  "invoke_atomic_red_team_version": null,
+  "atomic_status": "No release or commit evidenced in the registered manual/PowerShell captures.",
+  "python_version": "3.12.14",
+  "sigma_cli_version": "4.0.1",
+  "sqlite_backend_version": "2.2.0",
+  "guest": {
+    "machine": "WIN-DETECT-LAB",
+    "windows_edition": "EnterpriseEval",
+    "windows_display_version": "26H2",
+    "windows_build": "26300.9974",
+    "powershell": "5.1.26100.9818",
+    "timezone": "Pacific Standard Time",
+    "snapshot": "03-sigma-ready",
+    "cpus": 4,
+    "ram_mb": 6144,
+    "internal_network": "SIGMA-LAB-ISOLATED",
+    "shared_folder_count": 0,
+    "clipboard_mode_id": 3,
+    "iso_provenance_verified": false,
+    "source": "lab/vm-observation.json"
+  },
+  "host": {
+    "operating_system": "Microsoft Windows 10.0.26300",
+    "architecture": "X64",
+    "observed_shell": "7.6.9",
+    "git": "git version 2.56.1.windows.1"
+  },
+  "measured_engine": {
+    "product": "Zircolite",
+    "version": "4.7.1",
+    "platform": "windows-x64",
+    "bundled_python": "3.14.9",
+    "pySigma": "2.0.2",
+    "sqlite_backend": "2.1.1",
+    "sysmon_pipeline": "3.0.0",
+    "windows_pipeline": "3.0.0",
+    "sqlite_dll": "3.50.4.0",
+    "manifest": "vendor/Zircolite-4.7.1-windows-x64/THIRD_PARTY_LICENSES",
+    "sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+    "sigma_commit": "698f0912f571d5fac3bf8c51f5421139834a011c"
+  },
+  "secondary_fixture_engine": {
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "packages": {
+      "sigma-cli": "4.0.1",
+      "pysigma": "2.1.1",
+      "pysigma-backend-sqlite": "2.2.0",
+      "pysigma-pipeline-sysmon": "3.0.0",
+      "pysigma-pipeline-windows": "3.0.0"
+    },
+    "requirements": "lab/sigma-cli-requirements.txt",
+    "verified_on": "reports/sqlite-fixtures.json"
+  },
+  "hashes_sha256": {
+    "lab/vm-observation.json": "3A5362779B251B06641654E2F3E0C25C2E3042CAD14CC14823DB37CC38F18505",
+    "lab/sysmon/sysmon.xml": "A01594B9BFA179FE939203B20389FE9F9EBCAFFCC66CBDE27F991743EA7E4DEB",
+    "vendor/Zircolite-4.7.1-windows-x64/Zircolite.exe": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+    "vendor/Zircolite-4.7.1-windows-x64/config/config.yaml": "E4EE6B0695EEAD8D5DF82FB020C8EB2D34A3E54F46D1DA2E2075F5C449ECA9D0",
+    "lab/sigma-cli-requirements.txt": "B84FD16A7E815AB956DD92055CEE9E78E4DCB6E9C4C51FDD3A0BB20E3460E2C8"
+  }
+}

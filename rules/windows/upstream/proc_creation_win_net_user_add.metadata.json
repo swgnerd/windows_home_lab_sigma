@@ -1,0 +1,21 @@
+{
+  "rule_id": "cd219ff3-fa99-45d4-8380-a7d15116c6dc",
+  "title": "New User Created Via Net.EXE",
+  "source_url": "https://raw.githubusercontent.com/SigmaHQ/sigma/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_net_user_add.yml",
+  "source_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "sha256": "6E9C5D7EF5EAAB2ECC8064D6F4176B22D9CD31676AD190CE554414212B7A4206",
+  "retrieved_at_utc": "2026-11-18T18:26:53.9688756Z",
+  "license": "Detection Rule License (DRL) 1.1",
+  "license_url": "https://github.com/SigmaHQ/Detection-Rule-License",
+  "author": "Endgame, JHasenbusch (adapted to Sigma for oscd.community)",
+  "upstream_status": "test",
+  "scenario": "ACCOUNT-01",
+  "purpose": "Supplementary process-based rule; failed creation attempt is separate from successful-action metrics",
+  "guest_execution_status": "confirmed_by_user",
+  "guest_run_id": "account-net-denied-01",
+  "reported_exit_code": 0,
+  "reported_detection": true,
+  "reported_event_record_id_matches_source": true,
+  "reported_summary_and_five_hashes_saved": true,
+  "guest_artifacts_independently_reviewed": false
+}

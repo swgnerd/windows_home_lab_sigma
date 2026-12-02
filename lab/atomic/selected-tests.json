@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/redcanaryco/atomic-red-team",
+  "commit": "a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6",
+  "sigma_freeze_sha256": "0347F4E6D19CB67DF518D01A16CA8A4FBD58AE1E8D5FF831FCCF7523B0A98686",
+  "dataset": "supplementary-atomic",
+  "tests": [
+    {
+      "technique": "T1136.001",
+      "name": "Create a new user in PowerShell",
+      "guid": "bc8be0ac-475c-4fbf-9b1d-9fffd77afbde",
+      "source_path": "atomics/T1136.001/T1136.001.yaml",
+      "source_sha256": "397DEE40E2822730F97E9A5E9048CE22139E2D600BB11D5EB04E4375DC258CDC",
+      "rule": "ACCOUNT-01",
+      "cases": [{"id": "account", "expected_target_hits": 1, "intent": "Create a disposable disabled local account; check Security 4720, target SID and actor. Remove only the owned SID."}]
+    },
+    {
+      "technique": "T1027",
+      "name": "Execute base64-encoded PowerShell",
+      "guid": "a50d5a97-2531-499e-a1de-5544c74432c6",
+      "source_path": "atomics/T1027/T1027.yaml",
+      "source_sha256": "6801A43F34DF5C7B01842CC2B1155FD48651E71A9DF116C8BB76C78516303BB6",
+      "rule": "PS-01",
+      "cases": [
+        {"id": "ps-default", "expected_target_hits": 0, "intent": "Observe the published greeting under the standard input."},
+        {"id": "ps-positive", "expected_target_hits": 1, "intent": "Print the same greeting with a fixed benign PowerShell input. Confirm stdout and the exact child process."}
+      ]
+    },
+    {
+      "technique": "T1053.005",
+      "name": "Scheduled task Local",
+      "guid": "42f53695-ad4a-4546-abb6-7d837f644a71",
+      "source_path": "atomics/T1053.005/T1053.005.yaml",
+      "source_sha256": "4E21312A2B23BF4B5945EF2E4B71C7E470B50B71B121BD8FADDF8239C44411DE",
+      "rule": "TASK-01",
+      "cases": [{"id": "task", "expected_target_hits": 1, "intent": "Register a local one-time task with a harmless echo. Confirm the registration and remove the owned task before its trigger."}]
+    }
+  ]
+}

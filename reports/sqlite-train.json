@@ -1,0 +1,979 @@
+{
+  "registered_train_runs": 30,
+  "checks": 90,
+  "rows_including_reference_exports": 904,
+  "jsonl_sha256": "D613C3BCE83AAF9D83BD3DB95525ACB2A9E96DB719ABA644AA50994E802A5706",
+  "query_bundle_sha256": "9EB57C4D2C6B41C6ED4FE8E099997F6D259569F3A6FD55EE659D90C8A195692A",
+  "results": [
+    {
+      "run_id": "ps-train-b03",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b03",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b03",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b04",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b04",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b04",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b05",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b05",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b05",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b06",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b06",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b06",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6397
+      ],
+      "zircolite_record_ids": [
+        6397
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6415
+      ],
+      "zircolite_record_ids": [
+        6415
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a03",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a03",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6435
+      ],
+      "zircolite_record_ids": [
+        6435
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-a03",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6453
+      ],
+      "zircolite_record_ids": [
+        6453
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23134
+      ],
+      "zircolite_record_ids": [
+        23134
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6471
+      ],
+      "zircolite_record_ids": [
+        6471
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "ps-train-b02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23134
+    },
+    {
+      "run_id": "acc-train-b03",
+      "rule": "ACCOUNT-01",
+      "export_file": "security.evtx",
+      "sqlite_record_ids": [
+        23772
+      ],
+      "zircolite_record_ids": [
+        23772
+      ],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b03",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b03",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b04",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23772
+      ],
+      "zircolite_record_ids": [
+        23772
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23772
+    },
+    {
+      "run_id": "acc-train-b04",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23772
+    },
+    {
+      "run_id": "acc-train-b04",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23772
+    },
+    {
+      "run_id": "acc-train-b05",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23772
+      ],
+      "zircolite_record_ids": [
+        23772
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23772
+    },
+    {
+      "run_id": "acc-train-b05",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23772
+    },
+    {
+      "run_id": "acc-train-b05",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23772
+    },
+    {
+      "run_id": "acc-train-b01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security.evtx",
+      "sqlite_record_ids": [
+        23703
+      ],
+      "zircolite_record_ids": [
+        23703
+      ],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security.evtx",
+      "sqlite_record_ids": [
+        23832
+      ],
+      "zircolite_record_ids": [
+        23832
+      ],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b06",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "acc-train-b06",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "acc-train-b06",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "desk-train-b02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        24012
+      ],
+      "zircolite_record_ids": [
+        24012
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 24012
+    },
+    {
+      "run_id": "desk-train-b02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 24012
+    },
+    {
+      "run_id": "desk-train-b02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 24012
+    },
+    {
+      "run_id": "acc-train-a03",
+      "rule": "ACCOUNT-01",
+      "export_file": "security.evtx",
+      "sqlite_record_ids": [
+        23963
+      ],
+      "zircolite_record_ids": [
+        23963
+      ],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a03",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a03",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "task-train-a01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6936
+      ],
+      "zircolite_record_ids": [
+        6936
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6950
+      ],
+      "zircolite_record_ids": [
+        6950
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a03",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a03",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-a03",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6966
+      ],
+      "zircolite_record_ids": [
+        6966
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6978
+      ],
+      "zircolite_record_ids": [
+        6978
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [
+        6992
+      ],
+      "zircolite_record_ids": [
+        6992
+      ],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b03",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b03",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b03",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b04",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b04",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b04",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b05",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b05",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b05",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b06",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b06",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-b06",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-boundary-01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        23884
+      ],
+      "zircolite_record_ids": [
+        23884
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-boundary-01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "task-train-boundary-01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 23884
+    },
+    {
+      "run_id": "desk-train-b01",
+      "rule": "ACCOUNT-01",
+      "export_file": "security-with-reference.evtx",
+      "sqlite_record_ids": [
+        24012
+      ],
+      "zircolite_record_ids": [
+        24012
+      ],
+      "reference_hits": 1,
+      "source_reference_id": 24012
+    },
+    {
+      "run_id": "desk-train-b01",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 24012
+    },
+    {
+      "run_id": "desk-train-b01",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": 24012
+    },
+    {
+      "run_id": "acc-train-b02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security.evtx",
+      "sqlite_record_ids": [
+        24128
+      ],
+      "zircolite_record_ids": [
+        24128
+      ],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-b02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a02",
+      "rule": "ACCOUNT-01",
+      "export_file": "security.evtx",
+      "sqlite_record_ids": [
+        24234
+      ],
+      "zircolite_record_ids": [
+        24234
+      ],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a02",
+      "rule": "PS-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    },
+    {
+      "run_id": "acc-train-a02",
+      "rule": "TASK-01",
+      "export_file": "sysmon.evtx",
+      "sqlite_record_ids": [],
+      "zircolite_record_ids": [],
+      "reference_hits": 0,
+      "source_reference_id": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "train",
+  "rule_source_commit": "698f0912f571d5fac3bf8c51f5421139834a011c",
+  "engine_sha256": "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+  "rejected_run_ids": [],
+  "results": [
+    {
+      "RunId": "ps-train-a01",
+      "Rule": "ACCOUNT-01",
+      "RuleSHA256": "07E4A4B8899F265946A0F17B524526E3350FB64E0A6751975272DF84EF96DF85",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\data\\raw\\ps-train-a01\\export\\security-with-reference.evtx",
+      "InputSHA256": "AB7277658786A0E3656CD33F4AA51A0BF547D79A6154D6CCF41408442F91B158",
+      "Status": "MATCHES",
+      "Events": 3,
+      "MatchCount": 1,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\snapshot-reproducibility\\P\\batch-e6b7c442a12045059f59a125af9737b2\\ps-train-a01\\ACCOUNT-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "ps-train-a01",
+      "Rule": "PS-01",
+      "RuleSHA256": "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\data\\raw\\ps-train-a01\\export\\sysmon.evtx",
+      "InputSHA256": "D32FFBCDB5F00308D48E6FF0C262D7AB3D5A311DC5540C4B48029C2119E72CD5",
+      "Status": "MATCHES",
+      "Events": 5,
+      "MatchCount": 1,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\snapshot-reproducibility\\P\\batch-e6b7c442a12045059f59a125af9737b2\\ps-train-a01\\PS-01",
+      "Detail": ""
+    },
+    {
+      "RunId": "ps-train-a01",
+      "Rule": "TASK-01",
+      "RuleSHA256": "2F8CA8539179E6851171DD23F0D2E5A690E59B30D949AA6E29D04E7B33F82227",
+      "Input": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\data\\raw\\ps-train-a01\\export\\sysmon.evtx",
+      "InputSHA256": "D32FFBCDB5F00308D48E6FF0C262D7AB3D5A311DC5540C4B48029C2119E72CD5",
+      "Status": "NO_MATCH",
+      "Events": 5,
+      "MatchCount": 0,
+      "ResultPrefix": "C:\\Users\\Werzz\\Desktop\\домашняя лаба\\reports\\snapshot-reproducibility\\P\\batch-e6b7c442a12045059f59a125af9737b2\\ps-train-a01\\TASK-01",
+      "Detail": ""
+    }
+  ]
+}

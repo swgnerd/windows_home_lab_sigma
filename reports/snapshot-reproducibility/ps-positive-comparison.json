@@ -1,0 +1,63 @@
+{
+    "dataset":  "snapshot-reproducibility",
+    "batch_id":  "948de29a294d4d32b100e47d4da0af36",
+    "snapshot_uuid":  "9eb2be42-8a6c-4257-a855-9aa4d7bd5207",
+    "clone_name":  "WIN-DETECT-REPRO",
+    "clone_vm_uuid":  "e9d51011-7e1d-4a47-beb3-29fd94ed394d",
+    "clone_disk_uuid":  "7c30b055-555b-4a20-8d38-0f1cd1a3f782",
+    "host_provenance_sha256":  "731DE6B3ECADE3F6A095DE98FBBF622BFCE60F66B3A68B9B00EDA69983BDAB7B",
+    "expected_hardware_uuid":  "e9d51011-7e1d-4a47-beb3-29fd94ed394d",
+    "observed_hardware_uuid":  "e9d51011-7e1d-4a47-beb3-29fd94ed394d",
+    "archive_sha256":  "5213A18B3C8221AA4EECFBB6DBA4BD63087161F15921579D66A462CDA03BBAF1",
+    "original_report_sha256":  "D7A00D3674FE0A2080A02D1CBD5E86820E8D9A256A66880F8F2D2BEF2F5AF35A",
+    "freeze_sha256":  "0347F4E6D19CB67DF518D01A16CA8A4FBD58AE1E8D5FF831FCCF7523B0A98686",
+    "engine_sha256":  "9AEA8D4ABBAAF2698117116FF684E74889F274AFCE7086F87C05E89700973610",
+    "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C",
+    "atomic_guid":  "a50d5a97-2531-499e-a1de-5544c74432c6",
+    "rule":  "PS-01",
+    "expected_stdout":  "Hey, Atomic!",
+    "original_sysmon_record":  8669,
+    "original_4104_records":  [
+                                  2376
+                              ],
+    "original_target_hits":  1,
+    "original_other_hits":  0,
+    "original_processed_events":  3,
+    "repeat":  {
+                   "run_id":  "ps-positive",
+                   "host":  "WIN-DETECT-LAB",
+                   "atomic_guid":  "a50d5a97-2531-499e-a1de-5544c74432c6",
+                   "start_utc":  "2026-11-23T00:57:14.2971343Z",
+                   "end_utc":  "2026-11-23T00:57:20.2209052Z",
+                   "target_record_id":  4949,
+                   "process_id":  5712,
+                   "process_guid":  "{c92827ea-8f6d-6b03-d301-000000001100}",
+                   "image":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                   "command_line":  "\"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -EncodedCommand JABtAGUAcwBzAGEAZwBlACAAPQAgACIASABlAHkALAAgAEEAdABvAG0AaQBjACEAIgA7ACAAVwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAkAG0AZQBzAHMAYQBnAGUA",
+                   "process_created_utc":  "2026-11-23T00:57:17.2870000Z",
+                   "parent_record_id":  4947,
+                   "parent_process_id":  9968,
+                   "parent_process_guid":  "{c92827ea-8f6a-6b03-d101-000000001100}",
+                   "parent_image":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                   "parent_command_line":  "\"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -File \"C:\\Lab\\evidence\\atomic-series-948de29a294d4d32b100e47d4da0af36\\ps-positive\\observe.ps1\" ",
+                   "supporting_4104_ids":  [
+                                               428
+                                           ],
+                   "stdout_sha256":  "1A63D95993CC5D81F808B82F21EC7108B57C8041498D47BF12891E27E9F075CB",
+                   "source_action_sha256":  "90C9F2A63D237E3D8D91AF4BD84EC456590AA657A3BC9FE4F2B565DB0D9137D0",
+                   "sysmon_evtx_sha256":  "E4EB7F7F5DFDA80F65C32685F4F3CE8FCD7F08FF86F8880BE02BE99E97ED0D25",
+                   "powershell_evtx_sha256":  "D2833A8A4307E3B7B68CD8AECC4DA69DEF40CEB6CBAB305B8E5152F3A6C7D37D"
+               },
+    "engine_result":  {
+                          "processed_events":  2,
+                          "target_hits":  1,
+                          "other_hits":  0,
+                          "matched_record_ids":  [
+                                                     4949
+                                                 ],
+                          "engine_input":  "sysmon.evtx",
+                          "input_sha256":  "E4EB7F7F5DFDA80F65C32685F4F3CE8FCD7F08FF86F8880BE02BE99E97ED0D25",
+                          "rule_sha256":  "AAA77A412C21E6E98226E130B58F552C9E1A758BB0AE16822225B2FBC284B10C"
+                      },
+    "reproduced":  true
+}
